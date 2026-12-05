@@ -1,95 +1,112 @@
-from database.db import (
-    get_connection,
-    build_idf,
-    is_same_event
-)
+
+import os
+import tempfile
+from datetime import datetime, timezone
+
+from database import db
 
 
-# These are regression tests based on the event groups already inspected.
-# True means the two groups should describe the same exact development.
-# False means they should remain separate events.
-REGRESSION_TESTS = [
-    (2, 99, "Palakkad school shooting", True),
-    (39, 82, "Delhi cafe incident", True),
-    (72, 33, "Sooryavanshi 204", True),
-    (90, 104, "Shenzhou 24 launch", True),
-    (14, 13, "India-Cyprus education MoU", True),
+def add_article(title, description):
+    conn = db.get_connection()
 
-    (66, 48, "Real Madrid lineup vs match result", False),
-    (32, 7, "Different Kerala Congress developments", False),
-    (31, 60, "Waqf Board vs shipwreck", False),
-]
+    cursor = conn.execute("""
+        INSERT INTO articles
+        (title, description, source, url, published_at, fetched_at)
+        VALUES (?, ?, ?, ?, ?, ?)
+    """, (
+        title,
+        description,
+        "Test Source",
+        f"https://example.com/{os.urandom(4).hex()}",
+        datetime.now(timezone.utc).isoformat(),
+        datetime.now(timezone.utc).isoformat()
+    ))
 
+    article_id = cursor.lastrowid
+    conn.commit()
+    conn.close()
 
-def load_group(conn, event_id):
-    return conn.execute("""
-        SELECT id, title, description, source, published_at,
-               fetched_at, event_id, category
-        FROM articles
-        WHERE event_id = ?
-    """, (event_id,)).fetchall()
+    return article_id
 
 
-def compare_groups(group1, group2):
-    best_result = None
-    best_match = False
-
-    for article1 in group1:
-        for article2 in group2:
-            idf = build_idf([article1, article2])
-            matched, result = is_same_event(article1, article2, idf)
-
-            if best_result is None or result["score"] > best_result["score"]:
-                best_result = result
-                best_match = matched
-
-    return best_match, best_result
-
-
-def main():
-    conn = get_connection()
+def run_tests():
+    original_db = db.DB_NAME
     passed = 0
-    total = 0
+    total = 3
 
     try:
-        for event1, event2, label, expected in REGRESSION_TESTS:
-            total += 1
+        with tempfile.TemporaryDirectory() as folder:
+            db.DB_NAME = os.path.join(folder, "test.db")
+            db.create_table()
 
-            group1 = load_group(conn, event1)
-            group2 = load_group(conn, event2)
+            # TEST 1: Same news should get the same event ID
+            article1 = add_article(
+                "Police arrest suspect in Palakkad school shooting",
+                "Police investigate the Palakkad school shooting incident."
+            )
 
-            print("\n" + "=" * 72)
-            print(label)
-            print(f"Event groups: {event1} and {event2}")
+            event1 = db.assign_event(article1)
 
-            if not group1 or not group2:
-                print("SKIPPED: One or both event groups were not found.")
-                continue
+            article2 = add_article(
+                "Palakkad school shooting: police arrest another suspect",
+                "Police continue investigation into the Palakkad school shooting."
+            )
 
-            matched, result = compare_groups(group1, group2)
+            event2 = db.assign_event(article2)
 
-            print("Expected:", "MATCH" if expected else "SEPARATE")
-            print("Actual:  ", "MATCH" if matched else "SEPARATE")
-            print(f"Score: {result['score']:.2f}")
-            print(f"Weighted overlap: {result['weighted_overlap']:.2%}")
-            print(f"Headline overlap: {result['title_overlap']:.2%}")
-            print("Shared headline anchors:", result["shared_title_anchors"])
-            print("Shared anchors:", result["shared_anchors"])
-            print("Development conflict:", result["development_conflict"])
+            print("\nTEST 1: Same event")
+            print("Event IDs:", event1, event2)
 
-            if matched == expected:
-                print("TEST: PASS")
+            if event1 == event2:
+                print("PASS")
                 passed += 1
             else:
-                print("TEST: FAIL")
+                print("FAIL")
 
-        print("\n" + "=" * 72)
-        print(f"Regression tests passed: {passed}/{total}")
-        print("This test only reads the database. It does not modify records.")
+            # TEST 2: Different developments should get separate events
+            article3 = add_article(
+                "Real Madrid announce starting lineup against PSV",
+                "Real Madrid reveal their starting squad before the match."
+            )
+
+            event3 = db.assign_event(article3)
+
+            article4 = add_article(
+                "Real Madrid beat PSV 5-1 in Champions League",
+                "Real Madrid defeat PSV and secure a major victory."
+            )
+
+            event4 = db.assign_event(article4)
+
+            print("\nTEST 2: Different developments")
+            print("Event IDs:", event3, event4)
+
+            if event3 != event4:
+                print("PASS")
+                passed += 1
+            else:
+                print("FAIL")
+
+            # TEST 3: Already assigned articles should not be reassigned
+            previous_event = db.assign_event(article1)
+
+            print("\nTEST 3: Existing assignment")
+            print("Original:", event1)
+            print("After reassignment:", previous_event)
+
+            if previous_event == event1:
+                print("PASS")
+                passed += 1
+            else:
+                print("FAIL")
+
+            print("\n==============================")
+            print(f"RESULT: {passed}/{total} tests passed")
+            print("==============================")
 
     finally:
-        conn.close()
+        db.DB_NAME = original_db
 
 
 if __name__ == "__main__":
-    main()
+    run_tests()

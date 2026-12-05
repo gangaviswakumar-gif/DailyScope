@@ -1,13 +1,21 @@
 import math
 import re
-import sqlite3
+import os
+
+import psycopg
+from psycopg.rows import dict_row
+from dotenv import load_dotenv
+
 from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 
 from rapidfuzz import fuzz
 
 
-DB_NAME = "dailyscope.db"
+# Load DATABASE_URL from the project's .env file.
+load_dotenv()
+
+
 TIME_WINDOW_HOURS = 48
 
 # Conservative matching thresholds. These are combined with safeguards below;
@@ -94,130 +102,83 @@ POLITICAL_ACTION_GROUPS = {
 
 
 def get_connection():
-    conn = sqlite3.connect(DB_NAME)
-    conn.row_factory = sqlite3.Row
-    conn.execute("PRAGMA foreign_keys = ON")
-    return conn
+    """Create a PostgreSQL connection to the Supabase database."""
+    database_url = os.getenv("DATABASE_URL")
+
+    if not database_url:
+        raise ValueError(
+            "DATABASE_URL missing. Check that it is present in your .env file."
+        )
+
+    return psycopg.connect(
+        database_url,
+        row_factory=dict_row,
+        connect_timeout=10
+    )
 
 
 def create_table():
+    """
+    Verify that the PostgreSQL tables already exist.
+
+    Tables are created in Supabase, so this function deliberately does not
+    execute SQLite CREATE TABLE statements or modify the database schema.
+    """
     conn = get_connection()
 
-    conn.execute("""
-        CREATE TABLE IF NOT EXISTS events (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            canonical_title TEXT NOT NULL,
-            created_at TEXT NOT NULL,
-            importance_score REAL DEFAULT 0,
-            relevance_score REAL DEFAULT 0,
-            credibility_score REAL DEFAULT 0,
-            recency_score REAL DEFAULT 0,
-            coverage_score REAL DEFAULT 0,
-            ranking_score REAL DEFAULT 0
-        )
-    """)
+    try:
+        required_tables = {
+            "articles",
+            "events",
+            "selected_news",
+            "reports",
+            "sources"
+        }
 
-    conn.execute("""
-        CREATE TABLE IF NOT EXISTS articles (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            title TEXT NOT NULL,
-            description TEXT,
-            source TEXT,
-            url TEXT UNIQUE,
-            published_at TEXT,
-            category TEXT,
-            fetched_at TEXT,
-            event_id INTEGER,
-            FOREIGN KEY (event_id) REFERENCES events(id)
-        )
-    """)
+        rows = conn.execute("""
+            SELECT table_name
+            FROM information_schema.tables
+            WHERE table_schema = 'public'
+        """).fetchall()
 
-    conn.execute("""
-        CREATE TABLE IF NOT EXISTS selected_news (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            report_date TEXT NOT NULL,
-            category TEXT NOT NULL,
-            event_id INTEGER NOT NULL,
-            rank INTEGER NOT NULL,
-            ranking_score REAL NOT NULL,
-            selected_at TEXT NOT NULL,
-            UNIQUE(report_date, category, event_id),
-            FOREIGN KEY (event_id) REFERENCES events(id)
-        )
-    """)
+        existing_tables = {
+            row["table_name"] for row in rows
+        }
 
-    conn.execute("""
-        CREATE TABLE IF NOT EXISTS reports (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            report_date TEXT NOT NULL,
-            category TEXT NOT NULL,
-            event_id INTEGER NOT NULL,
-            title TEXT NOT NULL,
-            summary TEXT NOT NULL,
-            background TEXT NOT NULL,
-            impact TEXT NOT NULL,
-            sources_json TEXT NOT NULL,
-            model_name TEXT NOT NULL,
-            generated_at TEXT NOT NULL,
-            UNIQUE(report_date, category, event_id),
-            FOREIGN KEY (event_id) REFERENCES events(id)
-        )
-    """)
+        missing = required_tables - existing_tables
 
-    conn.execute("""
-        CREATE TABLE IF NOT EXISTS sources (
-            source_name TEXT PRIMARY KEY,
-            credibility_score REAL NOT NULL DEFAULT 50
-        )
-    """)
-
-    article_columns = {
-        row["name"]
-        for row in conn.execute("PRAGMA table_info(articles)").fetchall()
-    }
-
-    if "event_id" not in article_columns:
-        conn.execute("ALTER TABLE articles ADD COLUMN event_id INTEGER")
-
-    event_columns = {
-        row["name"]
-        for row in conn.execute("PRAGMA table_info(events)").fetchall()
-    }
-
-    ranking_columns = {
-        "importance_score": "REAL DEFAULT 0",
-        "relevance_score": "REAL DEFAULT 0",
-        "credibility_score": "REAL DEFAULT 0",
-        "recency_score": "REAL DEFAULT 0",
-        "coverage_score": "REAL DEFAULT 0",
-        "ranking_score": "REAL DEFAULT 0"
-    }
-
-    for column, data_type in ranking_columns.items():
-        if column not in event_columns:
-            conn.execute(
-                f"ALTER TABLE events ADD COLUMN {column} {data_type}"
+        if missing:
+            raise RuntimeError(
+                f"Missing PostgreSQL tables: {sorted(missing)}"
             )
 
-    conn.commit()
-    conn.close()
+        print("PostgreSQL database schema verified.")
+
+    finally:
+        conn.close()
 
 
 def parse_date(date_string):
+    """Convert a string or PostgreSQL datetime to a UTC-aware datetime."""
     if not date_string:
         return None
 
-    try:
-        value = date_string.replace("Z", "+00:00")
-        parsed = datetime.fromisoformat(value)
-
-        if parsed.tzinfo is None:
-            parsed = parsed.replace(tzinfo=timezone.utc)
-
-        return parsed.astimezone(timezone.utc)
-
-    except (ValueError, TypeError, AttributeError):
+    if isinstance(date_string, datetime):
+        parsed = date_string
+    elif isinstance(date_string, str):
+        try:
+            parsed = datetime.fromisoformat(
+                date_string.replace("Z", "+00:00")
+            )
+        except ValueError:
+            return None
+    else:
         return None
+
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=timezone.utc)
+
+    return parsed.astimezone(timezone.utc)
 
 
 def clean_text(text):
@@ -520,7 +481,7 @@ def _assign_event(conn, article_id):
         SELECT id, title, description, source, published_at,
                fetched_at, event_id, category
         FROM articles
-        WHERE id = ?
+        WHERE id = %s
     """, (article_id,)).fetchone()
 
     if article is None:
@@ -535,19 +496,21 @@ def _assign_event(conn, article_id):
     if matched_event_id is not None:
         event_id = matched_event_id
     else:
-        cursor = conn.execute("""
+        row = conn.execute("""
             INSERT INTO events (canonical_title, created_at)
-            VALUES (?, ?)
+            VALUES (%s, %s)
+            RETURNING id
         """, (
             article["title"],
-            datetime.now(timezone.utc).isoformat()
-        ))
-        event_id = cursor.lastrowid
+            datetime.now(timezone.utc)
+        )).fetchone()
+
+        event_id = row["id"]
 
     conn.execute("""
         UPDATE articles
-        SET event_id = ?
-        WHERE id = ?
+        SET event_id = %s
+        WHERE id = %s
     """, (event_id, article_id))
 
     return event_id
@@ -598,4 +561,4 @@ def assign_missing_events():
 
 if __name__ == "__main__":
     create_table()
-    print("Database tables and ranking columns ready!")
+    print("PostgreSQL database schema verified!")
