@@ -109,6 +109,10 @@ def test_known_pairs():
             print("Shared anchors:", details["shared_anchors"])
             print("Shared title anchors:", details["shared_title_anchors"])
             print("Development conflict:", details["development_conflict"])
+            print("Description score:", details["description_score"])
+            print("Description overlap:", details["description_overlap"])
+            print("Shared description anchors:",details["shared_description_anchors"]
+)
 
             if actual == expected:
                 print("\nPASS")

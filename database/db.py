@@ -301,39 +301,78 @@ def has_development_conflict(article1, article2):
 
 
 def calculate_similarity(article, candidate, idf=None):
+   
     """
-    Return explainable similarity measurements.
+    Calculate separate headline, description and full-text
+    similarity measurements.
+    """
 
-    A high score alone is not enough: the caller also checks anchor words,
-    overlap, time and development conflicts.
-    """
     title1 = clean_text(article["title"] or "")
     title2 = clean_text(candidate["title"] or "")
+
+    description1 = clean_text(article["description"] or "")
+    description2 = clean_text(candidate["description"] or "")
 
     text1 = article_text(article)
     text2 = article_text(candidate)
 
+    # Headline metrics
     title_score = fuzz.token_set_ratio(title1, title2)
-    combined_score = fuzz.token_set_ratio(text1, text2)
 
-    words1 = get_meaningful_words(text1)
-    words2 = get_meaningful_words(text2)
     title_words1 = get_meaningful_words(title1)
     title_words2 = get_meaningful_words(title2)
+
+    # Description metrics
+    description_score = fuzz.token_set_ratio(
+        description1,
+        description2
+    )
+
+    description_words1 = get_meaningful_words(description1)
+    description_words2 = get_meaningful_words(description2)
+
+    # Full article text metrics
+    words1 = get_meaningful_words(text1)
+    words2 = get_meaningful_words(text2)
+
+    combined_score = fuzz.token_set_ratio(text1, text2)
 
     if idf is None:
         all_words = words1.union(words2)
         idf = {word: 1.0 for word in all_words}
 
-    # Keep headline evidence separate so long descriptions cannot dilute it.
+    # Weighted overlap measurements
     overlap = weighted_overlap(words1, words2, idf)
-    title_overlap = weighted_overlap(title_words1, title_words2, idf)
 
+    title_overlap = weighted_overlap(
+        title_words1,
+        title_words2,
+        idf
+    )
+
+    description_overlap = weighted_overlap(
+        description_words1,
+        description_words2,
+        idf
+    )
+
+    # Shared words and anchors
     shared = words1.intersection(words2)
+
     shared_anchors = get_anchor_words(shared)
+
     shared_title_words = title_words1.intersection(title_words2)
     shared_title_anchors = get_anchor_words(shared_title_words)
 
+    shared_description_words = (
+        description_words1.intersection(description_words2)
+    )
+
+    shared_description_anchors = get_anchor_words(
+        shared_description_words
+    )
+
+    # Keep the existing score temporarily for comparison.
     final_score = (
         title_score * 0.35
         + title_overlap * 100 * 0.35
@@ -343,28 +382,46 @@ def calculate_similarity(article, candidate, idf=None):
 
     return {
         "score": final_score,
+
         "title_score": title_score,
         "title_overlap": title_overlap,
+
+        "description_score": description_score,
+        "description_overlap": description_overlap,
+
         "combined_score": combined_score,
         "weighted_overlap": overlap,
+
         "shared_words": sorted(shared),
         "shared_anchors": sorted(shared_anchors),
+
         "shared_title_words": sorted(shared_title_words),
         "shared_title_anchors": sorted(shared_title_anchors),
+
+        "shared_description_words": sorted(
+            shared_description_words
+        ),
+        "shared_description_anchors": sorted(
+            shared_description_anchors
+        ),
+
         "development_conflict": has_development_conflict(
-            article, candidate
+            article,
+            candidate
         )
     }
 
 
+
+
 def is_same_event(article, candidate, idf=None):
-    """Apply conservative matching rules, not just a score threshold."""
     result = calculate_similarity(article, candidate, idf)
 
+    # Never match articles with conflicting developments.
     if result["development_conflict"]:
         return False, result
 
-    # Very similar titles still need meaningful shared event details.
+    # Rule 1: Existing standard matching.
     standard_match = (
         result["score"] >= MIN_MATCH_SCORE
         and result["weighted_overlap"] >= MIN_WEIGHTED_OVERLAP
@@ -372,15 +429,18 @@ def is_same_event(article, candidate, idf=None):
         and len(result["shared_anchors"]) >= MIN_SHARED_ANCHORS
     )
 
-    # Headline-led path catches paraphrased reports whose descriptions differ.
-    headline_match = (
-        result["title_score"] >= 45
-        and result["title_overlap"] >= 0.30
-        and len(result["shared_title_anchors"]) >= 1
-        and result["score"] >= 40
+    # Rule 2: Description-led matching.
+    # Useful when two articles describe the same event
+    # but use different headlines.
+    description_match = (
+        result["description_score"] >= 50
+        and result["description_overlap"] >= 0.30
+        and len(result["shared_description_anchors"]) >= 4
+        and result["combined_score"] >= 50
+        and len(result["shared_anchors"]) >= 4
     )
 
-    if standard_match or headline_match:
+    if standard_match or description_match:
         return True, result
 
     return False, result
