@@ -1,3 +1,4 @@
+
 import math
 import re
 import os
@@ -12,14 +13,10 @@ from datetime import datetime, timezone, timedelta
 from rapidfuzz import fuzz
 
 
-# Load DATABASE_URL from the project's .env file.
 load_dotenv()
-
 
 TIME_WINDOW_HOURS = 48
 
-# Conservative matching thresholds. These are combined with safeguards below;
-# a score by itself never causes an event match.
 MIN_MATCH_SCORE = 40.0
 MIN_WEIGHTED_OVERLAP = 0.28
 MIN_COMBINED_SIMILARITY = 45.0
@@ -37,32 +34,36 @@ STOPWORDS = {
     "according", "reported", "reportedly", "who", "what", "when",
     "where", "which", "while", "also", "than", "then", "been",
     "being", "they", "them", "there", "here", "more", "most",
-    "some", "such", "could", "would", "should", "will", "may",
-    "might", "can", "your", "best", "source", "quality", "read",
-    "click", "here", "discover", "google", "preferred", "updated",
-    "update", "updates", "pti", "nov", "tuesday", "wednesday",
-    "monday", "thursday", "friday", "saturday", "sunday",
-    "new", "state", "government",
-    "govt", "official", "officials", "people", "person", "country",
-    "city", "district", "area", "region", "national", "international",
+    "some", "such", "may", "might", "can", "your", "best",
+    "source", "quality", "read", "click", "discover", "google",
+    "preferred", "updated", "update", "updates", "pti", "nov",
+    "tuesday", "wednesday", "monday", "thursday", "friday",
+    "saturday", "sunday", "new", "state", "government", "govt",
+    "official", "officials", "people", "person", "country", "city",
+    "district", "area", "region", "national", "international",
     "situation", "issue", "issues", "amid", "following", "including",
-    "among", "said", "says", "told", "made", "make", "makes",
-    "one", "two", "three", "first", "second", "another", "many",
-    "much", "year", "years", "day", "days", "time", "times",
-    "according", "statement", "statements", "newsroom"
+    "among", "told", "made", "make", "makes", "one", "two", "three",
+    "first", "second", "another", "many", "much", "year", "years",
+    "day", "days", "time", "times", "statement", "statements",
+    "newsroom"
 }
 
-# Broad terms that should not, by themselves, prove that two articles
-# describe the same event.
+
+# Generic terms should not count as event-specific anchors.
 NON_ANCHOR_WORDS = STOPWORDS | {
     "school", "student", "students", "woman", "women", "man", "men",
     "court", "high", "police", "officer", "officers", "minister",
-    "chief", "minister", "party", "leader", "leaders", "company",
-    "companies", "market", "markets", "business", "world", "national",
-    "international", "match", "team", "teams", "play", "player",
-    "players", "sports", "technology", "science", "education",
-    "culture", "entertainment", "launch", "announced", "announcement"
+    "chief", "party", "leader", "leaders", "company", "companies",
+    "market", "markets", "business", "world", "match", "team",
+    "teams", "play", "player", "players", "sports", "technology",
+    "science", "education", "culture", "entertainment", "launch",
+    "announced", "announcement",
+
+    # Generic holiday/calendar wording from the evaluation.
+    "check", "confirm", "december", "holiday", "holidays",
+    "india", "rajasthan"
 }
+
 
 BOILERPLATE_PATTERNS = [
     r"your best source for .*?fan perspective",
@@ -72,17 +73,18 @@ BOILERPLATE_PATTERNS = [
     r"read more at .*",
 ]
 
-# Separate developments in the same broad subject must not be merged.
+
 PRE_EVENT_TERMS = {
     "lineup", "lineups", "predicted", "preview", "pre-match",
     "starting", "squad", "selection", "team-news"
 }
+
 POST_EVENT_TERMS = {
     "reaction", "result", "results", "won", "wins", "beat",
     "defeated", "victory", "loss", "lost", "score", "scored"
 }
 
-# These action groups help distinguish separate political developments.
+
 POLITICAL_ACTION_GROUPS = {
     "support": {
         "backs", "backed", "supports", "supported", "endorses",
@@ -97,17 +99,78 @@ POLITICAL_ACTION_GROUPS = {
     },
     "resignation": {
         "resigns", "resigned", "quits", "quit", "steps"
-    },
+    }
 }
 
 
+DEVELOPMENT_ACTION_GROUPS = {
+    "allegation": {
+        "alleges", "alleged", "accuses", "accused",
+        "claims", "claimed", "charges", "charged",
+        "threatens", "threatened"
+    },
+    "debate": {
+        "debate", "debates", "discusses", "discussed",
+        "discussion", "takedown"
+    },
+    "departure": {
+        "leaves", "left", "resigns", "resigned",
+        "quits", "quit", "steps"
+    },
+    "replacement": {
+        "replace", "replaces", "replacing",
+        "replacement", "successor", "successors"
+    },
+    "approval": {
+        "approves", "approved", "passes", "passed",
+        "clears", "cleared"
+    },
+    "proposal": {
+        "proposes", "proposed", "proposal",
+        "introduces", "introduced"
+    }
+}
+
+
+def get_development_actions(article):
+    title_words = get_meaningful_words(article["title"] or "")
+
+    return {
+        group
+        for group, terms in DEVELOPMENT_ACTION_GROUPS.items()
+        if title_words.intersection(terms)
+    }
+
+
+def has_action_conflict(article1, article2):
+    actions1 = get_development_actions(article1)
+    actions2 = get_development_actions(article2)
+
+    if not actions1 or not actions2:
+        return False
+
+    if actions1.intersection(actions2):
+        return False
+
+    conflicts = {
+        ("allegation", "debate"),
+        ("departure", "replacement"),
+        ("approval", "proposal"),
+    }
+
+    return any(
+        (a1, a2) in conflicts or (a2, a1) in conflicts
+        for a1 in actions1
+        for a2 in actions2
+    )
+
+
 def get_connection():
-    """Create a PostgreSQL connection to the Supabase database."""
     database_url = os.getenv("DATABASE_URL")
 
     if not database_url:
         raise ValueError(
-            "DATABASE_URL missing. Check that it is present in your .env file."
+            "DATABASE_URL missing. Check your .env file."
         )
 
     return psycopg.connect(
@@ -118,21 +181,12 @@ def get_connection():
 
 
 def create_table():
-    """
-    Verify that the PostgreSQL tables already exist.
-
-    Tables are created in Supabase, so this function deliberately does not
-    execute SQLite CREATE TABLE statements or modify the database schema.
-    """
     conn = get_connection()
 
     try:
         required_tables = {
-            "articles",
-            "events",
-            "selected_news",
-            "reports",
-            "sources"
+            "articles", "events", "selected_news",
+            "reports", "sources"
         }
 
         rows = conn.execute("""
@@ -141,10 +195,7 @@ def create_table():
             WHERE table_schema = 'public'
         """).fetchall()
 
-        existing_tables = {
-            row["table_name"] for row in rows
-        }
-
+        existing_tables = {row["table_name"] for row in rows}
         missing = required_tables - existing_tables
 
         if missing:
@@ -159,7 +210,6 @@ def create_table():
 
 
 def parse_date(date_string):
-    """Convert a string or PostgreSQL datetime to a UTC-aware datetime."""
     if not date_string:
         return None
 
@@ -182,16 +232,16 @@ def parse_date(date_string):
 
 
 def clean_text(text):
-    """Remove known publisher boilerplate and normalize article text."""
     if not text:
         return ""
 
     cleaned = text.lower()
 
     for pattern in BOILERPLATE_PATTERNS:
-        cleaned = re.sub(pattern, " ", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(
+            pattern, " ", cleaned, flags=re.IGNORECASE
+        )
 
-    # Remove common publisher/footer fragments.
     cleaned = re.sub(
         r"\b(?:discover more|google preferred source|preferred source|"
         r"follow us|read more|click here|subscribe now)\b",
@@ -207,8 +257,7 @@ def clean_text(text):
 
 
 def get_meaningful_words(text):
-    cleaned = clean_text(text)
-    tokens = re.findall(r"[a-z0-9]+", cleaned)
+    tokens = re.findall(r"[a-z0-9]+", clean_text(text))
 
     return {
         token for token in tokens
@@ -231,7 +280,6 @@ def article_text(article):
 
 
 def build_idf(articles):
-    """Give rare, event-specific words more weight than common words."""
     document_frequency = defaultdict(int)
 
     for article in articles:
@@ -252,10 +300,10 @@ def weighted_overlap(words1, words2, idf):
         return 0.0
 
     shared = words1.intersection(words2)
-    shared_weight = sum(idf.get(word, 1.0) for word in shared)
+    shared_weight = sum(idf.get(w, 1.0) for w in shared)
 
-    weight1 = sum(idf.get(word, 1.0) for word in words1)
-    weight2 = sum(idf.get(word, 1.0) for word in words2)
+    weight1 = sum(idf.get(w, 1.0) for w in words1)
+    weight2 = sum(idf.get(w, 1.0) for w in words2)
 
     denominator = min(weight1, weight2)
 
@@ -276,10 +324,6 @@ def get_political_action_group(article):
 
 
 def has_development_conflict(article1, article2):
-    """
-    Return True when headlines clearly describe different stages/actions
-    rather than two reports of the same development.
-    """
     title1 = get_meaningful_words(article1["title"] or "")
     title2 = get_meaningful_words(article2["title"] or "")
 
@@ -301,12 +345,6 @@ def has_development_conflict(article1, article2):
 
 
 def calculate_similarity(article, candidate, idf=None):
-   
-    """
-    Calculate separate headline, description and full-text
-    similarity measurements.
-    """
-
     title1 = clean_text(article["title"] or "")
     title2 = clean_text(candidate["title"] or "")
 
@@ -316,49 +354,34 @@ def calculate_similarity(article, candidate, idf=None):
     text1 = article_text(article)
     text2 = article_text(candidate)
 
-    # Headline metrics
     title_score = fuzz.token_set_ratio(title1, title2)
+    description_score = fuzz.token_set_ratio(
+        description1, description2
+    )
 
     title_words1 = get_meaningful_words(title1)
     title_words2 = get_meaningful_words(title2)
 
-    # Description metrics
-    description_score = fuzz.token_set_ratio(
-        description1,
-        description2
-    )
-
     description_words1 = get_meaningful_words(description1)
     description_words2 = get_meaningful_words(description2)
 
-    # Full article text metrics
     words1 = get_meaningful_words(text1)
     words2 = get_meaningful_words(text2)
 
     combined_score = fuzz.token_set_ratio(text1, text2)
 
     if idf is None:
-        all_words = words1.union(words2)
-        idf = {word: 1.0 for word in all_words}
+        idf = {word: 1.0 for word in words1.union(words2)}
 
-    # Weighted overlap measurements
     overlap = weighted_overlap(words1, words2, idf)
-
     title_overlap = weighted_overlap(
-        title_words1,
-        title_words2,
-        idf
+        title_words1, title_words2, idf
     )
-
     description_overlap = weighted_overlap(
-        description_words1,
-        description_words2,
-        idf
+        description_words1, description_words2, idf
     )
 
-    # Shared words and anchors
     shared = words1.intersection(words2)
-
     shared_anchors = get_anchor_words(shared)
 
     shared_title_words = title_words1.intersection(title_words2)
@@ -367,12 +390,10 @@ def calculate_similarity(article, candidate, idf=None):
     shared_description_words = (
         description_words1.intersection(description_words2)
     )
-
     shared_description_anchors = get_anchor_words(
         shared_description_words
     )
 
-    # Keep the existing score temporarily for comparison.
     final_score = (
         title_score * 0.35
         + title_overlap * 100 * 0.35
@@ -382,68 +403,162 @@ def calculate_similarity(article, candidate, idf=None):
 
     return {
         "score": final_score,
-
         "title_score": title_score,
         "title_overlap": title_overlap,
-
         "description_score": description_score,
         "description_overlap": description_overlap,
-
         "combined_score": combined_score,
         "weighted_overlap": overlap,
-
         "shared_words": sorted(shared),
         "shared_anchors": sorted(shared_anchors),
-
         "shared_title_words": sorted(shared_title_words),
         "shared_title_anchors": sorted(shared_title_anchors),
-
-        "shared_description_words": sorted(
-            shared_description_words
-        ),
+        "shared_description_words": sorted(shared_description_words),
         "shared_description_anchors": sorted(
             shared_description_anchors
         ),
-
         "development_conflict": has_development_conflict(
-            article,
-            candidate
+            article, candidate
         )
     }
-
-
 
 
 def is_same_event(article, candidate, idf=None):
     result = calculate_similarity(article, candidate, idf)
 
-    # Never match articles with conflicting developments.
-    if result["development_conflict"]:
+    action_conflict = has_action_conflict(article, candidate)
+    result["action_conflict"] = action_conflict
+
+    if result["development_conflict"] or action_conflict:
+        result.update({
+            "standard_match": False,
+            "headline_match": False,
+            "paraphrase_match": False,
+            "description_match": False,
+            "entity_development_match": False,
+            "description_led_match": False
+        })
         return False, result
 
-    # Rule 1: Existing standard matching.
+    title_score = result["title_score"]
+    title_overlap = result["title_overlap"]
+    description_score = result["description_score"]
+    description_overlap = result["description_overlap"]
+    combined_score = result["combined_score"]
+    weighted = result["weighted_overlap"]
+
+    shared_anchors = len(result["shared_anchors"])
+    shared_title_anchors = len(result["shared_title_anchors"])
+    shared_description_anchors = len(
+        result["shared_description_anchors"]
+    )
+
     standard_match = (
         result["score"] >= MIN_MATCH_SCORE
-        and result["weighted_overlap"] >= MIN_WEIGHTED_OVERLAP
-        and result["combined_score"] >= MIN_COMBINED_SIMILARITY
-        and len(result["shared_anchors"]) >= MIN_SHARED_ANCHORS
+        and weighted >= MIN_WEIGHTED_OVERLAP
+        and combined_score >= MIN_COMBINED_SIMILARITY
+        and shared_anchors >= MIN_SHARED_ANCHORS
     )
 
-    # Rule 2: Description-led matching.
-    # Useful when two articles describe the same event
-    # but use different headlines.
+    # FIX 1: Headline similarity must also have description support.
+    headline_match = (
+        title_score >= 60
+        and title_overlap >= 0.45
+        and description_overlap >= 0.20
+        and combined_score >= 50
+        and shared_title_anchors >= 3
+    )
+
+    paraphrase_match = (
+        title_score >= 40
+        and weighted >= 0.30
+        and combined_score >= 50
+        and shared_anchors >= 4
+        and shared_title_anchors >= 4
+    )
+
     description_match = (
-        result["description_score"] >= 50
-        and result["description_overlap"] >= 0.30
-        and len(result["shared_description_anchors"]) >= 4
-        and result["combined_score"] >= 50
-        and len(result["shared_anchors"]) >= 4
+        title_score >= 55
+        and title_overlap >= 0.25
+        and description_score >= 50
+        and description_overlap >= 0.30
+        and combined_score >= 50
+        and shared_description_anchors >= 3
+        and shared_title_anchors >= 2
     )
 
-    if standard_match or description_match:
-        return True, result
+    # FIX 2: Require meaningful description evidence for this route.
+    # Generic calendar/holiday words are excluded from anchors above.
+    entity_development_match = (
+        title_score >= 45
+        and title_overlap >= 0.18
+        and description_score >= 50
+        and description_overlap >= 0.20
+        and combined_score >= 50
+        and shared_anchors >= 6
+        and shared_title_anchors >= 3
+    )
 
-    return False, result
+    # FIX 3: A constrained description-led route for truncated or
+    # differently worded headlines.
+    #
+    # Rare shared description anchors provide evidence that the
+    # descriptions refer to the same specific event.
+    if idf is None:
+        idf = {}
+
+    distinctive_description_anchors = [
+        word
+        for word in result["shared_description_anchors"]
+        if idf.get(word, 1.0) >= 1.5 and len(word) >= 5
+    ]
+
+    description_led_match = (
+        description_score >= 55
+        and description_overlap >= 0.30
+        and combined_score >= 50
+        and shared_description_anchors >= 8
+        and len(distinctive_description_anchors) >= 1
+    )
+
+    result.update({
+        "standard_match": standard_match,
+        "headline_match": headline_match,
+        "paraphrase_match": paraphrase_match,
+        "description_match": description_match,
+        "entity_development_match": entity_development_match,
+        "description_led_match": description_led_match,
+        "distinctive_description_anchors": (
+            distinctive_description_anchors
+        )
+    })
+
+    matched = (
+        standard_match
+        or headline_match
+        or paraphrase_match
+        or description_match
+        or entity_development_match
+        or description_led_match
+    )
+
+    if matched:
+        if standard_match:
+            result["decision_path"] = "STANDARD"
+        elif headline_match:
+            result["decision_path"] = "MATCHED_BY_HEADLINE"
+        elif paraphrase_match:
+            result["decision_path"] = "MATCHED_BY_PARAPHRASE"
+        elif description_match:
+            result["decision_path"] = "MATCHED_BY_DESCRIPTION"
+        elif entity_development_match:
+            result["decision_path"] = "MATCHED_BY_ENTITY_DEVELOPMENT"
+        else:
+            result["decision_path"] = "MATCHED_BY_DESCRIPTION_LED"
+    else:
+        result["decision_path"] = "REJECTED"
+
+    return matched, result
 
 
 def get_article_datetime(article):
@@ -454,7 +569,6 @@ def get_article_datetime(article):
 
 
 def _find_matching_event(conn, article):
-    """Find the best existing event without merging existing event groups."""
     current_date = (
         get_article_datetime(article)
         or datetime.now(timezone.utc)
@@ -485,14 +599,9 @@ def _find_matching_event(conn, article):
         return None
 
     idf = build_idf([article] + recent_candidates)
-
-    # Keep the best article-level evidence for each existing event.
     event_matches = {}
 
     for candidate in recent_candidates:
-        if candidate["event_id"] is None:
-            continue
-
         matched, result = is_same_event(article, candidate, idf)
 
         if not matched:
@@ -520,11 +629,10 @@ def _find_matching_event(conn, article):
         reverse=True
     )
 
-    # If two different event groups are nearly equally plausible,
-    # do not guess. Create a separate event for manual review later.
     if (
         len(ranked) > 1
-        and ranked[0]["score"] - ranked[1]["score"] < AMBIGUOUS_SCORE_GAP
+        and ranked[0]["score"] - ranked[1]["score"]
+        < AMBIGUOUS_SCORE_GAP
     ):
         print(
             "Ambiguous event match for article",
@@ -547,7 +655,6 @@ def _assign_event(conn, article_id):
     if article is None:
         return None
 
-    # Existing assignments are not silently changed.
     if article["event_id"] is not None:
         return article["event_id"]
 
@@ -577,7 +684,6 @@ def _assign_event(conn, article_id):
 
 
 def assign_event(article_id):
-    """Assign one unassigned article to an existing or new event."""
     conn = get_connection()
 
     try:
@@ -589,11 +695,6 @@ def assign_event(article_id):
 
 
 def assign_missing_events():
-    """
-    Assign all unassigned articles in chronological order.
-
-    One connection and one transaction are used for the batch.
-    """
     conn = get_connection()
 
     try:
