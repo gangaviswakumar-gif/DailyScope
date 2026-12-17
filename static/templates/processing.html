@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% block title %}DailyScope — Edition {{ job_id }} in preparation{% endblock %}{% block page %}processing{% endblock %}
+{% block content %}
+<section class="processing-wrap" data-job-id="{{ job_id }}" id="processing">
+<div class="eyebrow red">From the newsroom / Edition No. {{ '%03d'|format(job_id) }}</div>
+<h1>Preparing your edition<span class="brand-dot">.</span></h1><p class="lede">The presses are in motion. Your report is assembled from a fixed snapshot, not from a new collection.</p>
+<div class="processing-panel">
+<div class="status-row"><span id="job-state" class="stamp">Connecting</span><span id="stage-time" class="note">Waiting for worker status</span></div>
+<h2 id="stage-name" aria-live="polite">Checking the news desk</h2><p id="stage-detail" class="note">Live status is read from Supabase and the worker's latest checkpoint.</p>
+<div class="progress-label"><span>Reports saved</span><strong id="progress-count">—</strong></div><progress id="job-progress" max="1" aria-label="Saved reports"></progress>
+<div class="job-metrics grid grid-cols-3 gap-4"><div><strong id="job-articles">—</strong><span>Frozen articles</span></div><div><strong id="job-selected">—</strong><span>Selected stories</span></div><div><strong id="job-generated">—</strong><span>Saved reports</span></div></div>
+<ol class="stage-list" id="stage-list"><li data-stage="queued">Queue edition</li><li data-stage="matching">Recover article assignments</li><li data-stage="ranking">Validate events & rank</li><li data-stage="selection">Remove duplicates & select</li><li data-stage="writing">Retrieve evidence, write & verify</li><li data-stage="completed">Edition available</li></ol>
+<div id="processing-message" class="message" role="status" aria-live="polite"></div>
+<div class="actions"><a href="{{ url_for('home') }}" class="btn btn-outline">← Back to home</a><a id="read-report" class="btn btn-primary" href="{{ url_for('report', job_id=job_id) }}" hidden>Read edition →</a></div>
+</div><p class="fineprint">You can leave this page safely. Progress reflects committed report rows, not a time estimate. If the worker has stopped, restart it in your project terminal; this page does not launch a second worker.</p>
+</section>{% endblock %}

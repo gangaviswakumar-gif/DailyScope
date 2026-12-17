@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% block title %}DailyScope — The Daily Edition{% endblock %}</title>
+<!-- Tailwind Play CDN for local development. The local stylesheet also supports offline use. -->
+<script defer src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script defer src="{{ url_for('static', filename='app.js') }}"></script></head>
+<body data-page="{% block page %}{% endblock %}">
+<div class="paper-shell mx-auto">
+<header class="masthead">
+  <div class="masthead-top flex items-center justify-between"><a class="small-link" href="{{ url_for('home') }}">DailyScope / Home</a><span class="eyebrow" data-live-date>India edition</span><span class="eyebrow edition-clock" data-live-time>— IST</span></div>
+  <div class="brand"><a href="{{ url_for('home') }}" aria-label="DailyScope home">DailyScope<span class="brand-dot">.</span></a></div>
+  <div class="tagline">Beyond headlines. Into context.</div>
+  <div class="masthead-bottom"><span>Independent news digest</span><span class="ornament" aria-hidden="true">◆</span><span>AI-assisted · Source-linked</span></div>
+</header>
+<main id="main">{% block content %}{% endblock %}</main>
+<footer class="footer"><span>DAILYSCOPE &nbsp; / &nbsp; THE DAILY EDITION</span><span>Read widely. Think critically.</span></footer>
+</div></body></html>

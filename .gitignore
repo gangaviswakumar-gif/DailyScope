@@ -1,5 +1,5 @@
-venv/
+.dailyscope_state/
+ranking_job_*_checkpoint.json
+dedup_job_*_checkpoint.json
+exports/
 .env
-__pycache__/
-*.pyc
-*.db

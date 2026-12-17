@@ -1,0 +1,25 @@
+{% extends 'base.html' %}{% block page %}home{% endblock %}
+{% block content %}
+<section class="front-grid grid gap-8 lg:grid-cols-3">
+ <div class="hero lg:col-span-2">
+ <div class="eyebrow red">The editor's desk &nbsp; / &nbsp; News intelligence</div>
+ <h1>The world,<br><em>in perspective.</em></h1>
+ <p class="lede">A considered digest of the stories that matter. From public affairs and markets to science, learning, sport and culture — one edition, with context.</p>
+ <div class="actions flex flex-wrap gap-3"><button id="generate" class="btn btn-primary" type="button" disabled>Generate report <span aria-hidden="true">↗</span></button><a id="latest-link" class="btn btn-outline" href="{{ url_for('latest') }}">Read last edition <span aria-hidden="true">→</span></a></div>
+ <p id="home-message" class="message" role="status" aria-live="polite">Connecting to the news desk…</p>
+ <div id="active-job" class="active-notice" hidden><span>Unfinished edition</span><a id="active-link" href="#">View processing status →</a></div>
+ </div>
+ <aside class="dispatch">
+ <div class="eyebrow dispatch-heading">The newsroom <span class="ornament">◆</span></div>
+ <div class="metric"><span class="metric-label">Last report generated</span><strong id="last-report">—</strong><span id="last-report-time" class="note">Checking records…</span></div>
+ <div class="metric"><span class="metric-label">Time since collection</span><strong id="collection-age">—</strong><span id="collection-time" class="note">Checking records…</span></div>
+ <div class="metric"><span class="metric-label">Articles in the database</span><strong id="total-articles">—</strong><span class="note">Stored source articles</span></div>
+ <div class="metric"><span class="metric-label">Articles after last cutoff</span><strong id="new-articles">—</strong><span class="note">Available for the next edition, including any queued snapshot</span></div>
+ </aside>
+</section>
+<section class="below-fold"><div class="section-heading"><h2>Across the world of news</h2><span class="eyebrow">Five desks · One edition</span></div>
+<div class="desks grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+{% for n, title, desc in [('01','Politics','Governance & public affairs'),('02','Business','Economy & markets'),('03','Science','Research & technology'),('04','Education','Learning & careers'),('05','Culture','Sports & entertainment')] %}<div class="desk"><span class="desk-number">{{ n }}</span><h3>{{ title }}</h3><p>{{ desc }}</p></div>{% endfor %}
+</div></section>
+<p class="fineprint">Reports are generated from a frozen collection window. Source availability and AI-assisted verification can vary. The separate pipeline worker must be running to process a queued edition.</p>
+{% endblock %}

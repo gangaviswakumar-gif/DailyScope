@@ -1,0 +1,1391 @@
+{
+  "signature": "80640f0d13b4a2aebe80ae816b02d5fe9682c6ede60bef9aa4ac56ea8a87a9a3",
+  "batches": {
+    "1": [
+      {
+        "event_id": 1,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Kerala Tourism's launch of Brand Wayanad and experiential trails promotes sustainable local development and community-led tourism following the 2024 landslides."
+      },
+      {
+        "event_id": 2,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A student being injured by a firearm going off inside a government school in Kerala is a critical safety and law enforcement issue."
+      },
+      {
+        "event_id": 3,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Political developments regarding the LDF highlighting an RSP rift with the UDF directly impact state-level political dynamics in Kerala."
+      },
+      {
+        "event_id": 4,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Discussions surrounding the Kerala Infrastructure Investment Fund Board involve important fiscal federalism and state financial matters."
+      },
+      {
+        "event_id": 5,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "The Kerala government seeking central intervention after oil companies refuse pure petrol for ethanol testing is a significant administrative and energy policy issue."
+      },
+      {
+        "event_id": 6,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "The RSP staking claim to a cabinet-rank equivalent post affects coalition politics and governance arrangements within Kerala."
+      },
+      {
+        "event_id": 7,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Public infighting and cyberattack disputes among Congress leaders in Kerala reflect ongoing state-level political tensions."
+      },
+      {
+        "event_id": 8,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "International legal developments concerning a foreign hacker sentencing have minimal direct relevance to general readers in India."
+      },
+      {
+        "event_id": 9,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "A video game guide and checklist provide trivial, promotional content with no general public importance."
+      },
+      {
+        "event_id": 10,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "Video game secrets and Easter egg locations are promotional and entertainment content with low news value."
+      },
+      {
+        "event_id": 11,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Rumoured global technology product roadmaps are of routine interest to tech consumers rather than being matters of major public significance."
+      },
+      {
+        "event_id": 12,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Upcoming affordable consumer technology devices expected in global markets offer routine commercial relevance for Indian buyers."
+      },
+      {
+        "event_id": 13,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Bilateral educational discussions between India and Cyprus represent routine diplomatic and institutional engagement."
+      },
+      {
+        "event_id": 14,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Official follow-up meetings regarding the India-Cyprus higher education MoU are standard diplomatic updates."
+      },
+      {
+        "event_id": 15,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Macroeconomic reports concerning the Indian rupee's performance, structural weaknesses, and economic reforms have broad national significance."
+      },
+      {
+        "event_id": 16,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Social media commentary and personal comparisons of tax benefits between Norway and India are opinion-based and of limited public importance."
+      },
+      {
+        "event_id": 17,
+        "importance": "low",
+        "relevance": "high",
+        "reason": "A webinar on women-led heritage preservation practices in Kerala highlights local cultural conservation efforts."
+      },
+      {
+        "event_id": 18,
+        "importance": "low",
+        "relevance": "high",
+        "reason": "Local resident demands for nightlife restrictions at Kozhikode beach address civic safety and community management issues."
+      },
+      {
+        "event_id": 19,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "The screening of a restored classic regional film at a festival is a cultural announcement of niche interest."
+      },
+      {
+        "event_id": 20,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "A routine football match draw in an IWL fixture involving Gokulam Kerala FC is of interest primarily to sports fans and club followers."
+      }
+    ],
+    "2": [
+      {
+        "event_id": 21,
+        "importance": "low",
+        "relevance": "high",
+        "reason": "Routine administrative reversal of a sub-engineer's suspension in Kerala."
+      },
+      {
+        "event_id": 22,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Cyber police FIR regarding a significant tax fraud scheme resulting in a multi-crore loss in Kerala."
+      },
+      {
+        "event_id": 23,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Political commentary and calls for peace between India and Pakistan by a former foreign official."
+      },
+      {
+        "event_id": 24,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "A major traditional and religious festival drawing large crowds in neighboring Tamil Nadu."
+      },
+      {
+        "event_id": 25,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "Consumer electronics rumor regarding unreleased smartphone design leaks."
+      },
+      {
+        "event_id": 26,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Local tourism expansion announcement in Telangana ahead of sporting events."
+      },
+      {
+        "event_id": 27,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "General technology commentary on AI agents and hardware repairs."
+      },
+      {
+        "event_id": 28,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Traditional celebrations and mass gatherings for a major cultural festival in India."
+      },
+      {
+        "event_id": 29,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "International scientific infrastructure update concerning Arctic satellite tracking."
+      },
+      {
+        "event_id": 30,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Important public health update regarding critical medical interventions during a major pilgrimage in Kerala."
+      },
+      {
+        "event_id": 31,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Kerala High Court decision refusing to interfere with the state government's reconstitution of the Waqf Board."
+      },
+      {
+        "event_id": 32,
+        "importance": "low",
+        "relevance": "high",
+        "reason": "Internal political factional dispute within the Congress party in Kerala."
+      },
+      {
+        "event_id": 33,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Historic sporting achievement by an Indian cricketer breaking international batting records."
+      },
+      {
+        "event_id": 34,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Diplomatic discourse and differing views on bilateral relations between India and Nepal."
+      },
+      {
+        "event_id": 35,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Police arrest and counter-terrorism investigation involving online radicalization networks linked to Jammu and Kashmir."
+      },
+      {
+        "event_id": 36,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Significant international economic development concerning potential US tariff hikes affecting India and major trading partners."
+      },
+      {
+        "event_id": 37,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Global entertainment industry launch statistics for a video game."
+      },
+      {
+        "event_id": 38,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Grave criminal allegations and arrest of a teacher for sexual harassment and extortion of a student."
+      },
+      {
+        "event_id": 39,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Major crime report regarding a gang rape in Delhi leading to multiple arrests."
+      },
+      {
+        "event_id": 40,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Judicial appointment proposal by the Supreme Court Collegium involving a High Court Chief Justice."
+      }
+    ],
+    "3": [
+      {
+        "event_id": 41,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "The State Food Commission assessing tribal settlement PDS access and school meals in Vithura is a meaningful development directly relevant to local governance in Kerala."
+      },
+      {
+        "event_id": 42,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "A promotional style report on Dev Deepawali and its economic impact in Kashi carries limited direct importance and moderate national cultural relevance."
+      },
+      {
+        "event_id": 43,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A report regarding a management rift for a football player has narrow interest and low direct relevance to general readers in India."
+      },
+      {
+        "event_id": 44,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Kerala's policy decision to pilot lighter school bags limited to 10% of student weight is a significant social development directly impacting students and parents in the state."
+      },
+      {
+        "event_id": 45,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "A viral human-interest story about a Japanese couple getting remarried in Lucknow has low public policy importance but moderate cultural interest across India."
+      },
+      {
+        "event_id": 46,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Statements by Sreedharan on funding and solar-powered semi-high-speed rail corridors in Kerala carry high infrastructure and public policy significance for the region."
+      },
+      {
+        "event_id": 47,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Technical gaming updates regarding cloud streaming for GTA 6 are of narrow relevance to specific gamers rather than the general public."
+      },
+      {
+        "event_id": 48,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Routine sports lineup announcements for international football matches have low general audience relevance in India."
+      },
+      {
+        "event_id": 49,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Nvidia CEO Jensen Huang issuing an apology to staff carries meaningful corporate governance significance with broad tech industry relevance."
+      },
+      {
+        "event_id": 50,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Astronomical discoveries regarding a star's thermonuclear pulse are of scientific interest but have limited direct relevance to the general audience."
+      },
+      {
+        "event_id": 51,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Gukesh playing in the World Chess Championship match is a major sporting event with high national interest and relevance in India."
+      },
+      {
+        "event_id": 52,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "NASA seeking proposals for the future of the Hubble Space Telescope is an important international scientific development with limited direct local impact."
+      },
+      {
+        "event_id": 53,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "A minor disciplinary detail about a football player arriving late for a meeting is trivial sports gossip."
+      },
+      {
+        "event_id": 54,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "The Kerala High Court denying pre-arrest bail in a major financial misappropriation case involves significant legal and public accountability issues in the state."
+      },
+      {
+        "event_id": 55,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "The commencement of the National Crafts Mela is a meaningful cultural event showcasing national folk traditions and heritage."
+      },
+      {
+        "event_id": 56,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Ben Stokes and international players registering for the IPL auction is a major sporting development with high relevance to cricket fans across India."
+      },
+      {
+        "event_id": 57,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "An academic study on internet addiction using machine learning models is primarily of niche scholarly interest."
+      },
+      {
+        "event_id": 58,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "The Kerala government's clarification to the High Court regarding license-printing contracts addresses administrative transparency and governance matters relevant to the state."
+      },
+      {
+        "event_id": 59,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Post-race commentary and analysis regarding international Formula 1 driving maneuvers have limited relevance to general readers in India."
+      },
+      {
+        "event_id": 60,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "The Kerala government assuring the High Court of measures to minimize environmental impacts from a sunken container ship is a critical environmental and public safety issue for the state."
+      }
+    ],
+    "4": [
+      {
+        "event_id": 61,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Coast Guard rescue operation involving a foreign national in Kochi, directly relevant to Kerala readers."
+      },
+      {
+        "event_id": 62,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Halt of food and medicine kits for extremely poor families in Kochi due to fund cuts carries significant social impact for local readers."
+      },
+      {
+        "event_id": 63,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Routine football club grievance regarding referee decisions with limited general audience relevance in India."
+      },
+      {
+        "event_id": 64,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Scientific discovery of an ancient coral atoll beneath the Atlantic Ocean with broad scientific interest but limited direct relevance to India."
+      },
+      {
+        "event_id": 65,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "Promotional information regarding international streaming discounts."
+      },
+      {
+        "event_id": 66,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Routine European football match result and commentary."
+      },
+      {
+        "event_id": 67,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Political alliance renewal between BJP and Shiromani Akali Dad ahead of assembly polls carries significant national political importance."
+      },
+      {
+        "event_id": 68,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Scientific prediction regarding increased lightning frequency due to temperature rises, relevant broadly to environmental discussions."
+      },
+      {
+        "event_id": 69,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Astronomical observation of a stellar merger in a distant galaxy with minor direct audience impact."
+      },
+      {
+        "event_id": 70,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Developments surrounding former Bangladesh Prime Minister Sheikh Hasina's planned return and extradition stance hold high geopolitical relevance for India."
+      },
+      {
+        "event_id": 71,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Routine European football tournament match report."
+      },
+      {
+        "event_id": 72,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Exceptional sporting achievement by a young Indian cricket prodigy in an international tournament."
+      },
+      {
+        "event_id": 73,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Bilateral medical delegation visit to Hyderabad to build healthcare ties and exchanges."
+      },
+      {
+        "event_id": 74,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Archaeological discovery of an ancient human skeleton in Mexico of international scientific interest."
+      },
+      {
+        "event_id": 75,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Recipient announcement for a national cultural award in India."
+      },
+      {
+        "event_id": 76,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Significant market movements and corporate developments affecting major Indian companies and stock indices."
+      },
+      {
+        "event_id": 77,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Market outlook and economic conditions concerning Indian equities and foreign portfolio investments."
+      },
+      {
+        "event_id": 78,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Investigative report on high-level regulatory and governmental push regarding the potential listing of Tata Sons."
+      },
+      {
+        "event_id": 79,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Broadening food inflation and its financial squeeze on Indian households, carrying direct economic relevance."
+      },
+      {
+        "event_id": 80,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Major stock market decline and predictive outlook for Indian indices impacting investors nationwide."
+      }
+    ],
+    "5": [
+      {
+        "event_id": 81,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "An astronomical forecast about a future supermoon is of routine and minor interest."
+      },
+      {
+        "event_id": 82,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A serious crime involving arrests in the capital carries major domestic and public significance."
+      },
+      {
+        "event_id": 83,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Routine stock market watch listings have narrow audience relevance mainly for investors."
+      },
+      {
+        "event_id": 84,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "A scientific initiative by a university in Kerala to discover new drugs has notable local and scientific importance."
+      },
+      {
+        "event_id": 85,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A sharp crash in gold prices and rising loan defaults affect the broader Indian financial sector significantly."
+      },
+      {
+        "event_id": 86,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "A corporate pavilion reception at an international exhibition abroad has minimal general news value."
+      },
+      {
+        "event_id": 87,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Foreign coalition politics in Israel has limited direct audience relevance in India."
+      },
+      {
+        "event_id": 88,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A violent attack inside a police station involving multiple injuries is a major public safety incident."
+      },
+      {
+        "event_id": 89,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A severe crime against a child involves critical public safety and legal concerns within the country."
+      },
+      {
+        "event_id": 90,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "International space missions carry broad scientific and geopolitical interest."
+      },
+      {
+        "event_id": 91,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Corporate leadership updates and personal commentary on a foreign tech executive have limited direct impact on local audiences."
+      },
+      {
+        "event_id": 92,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "A public consultation on laws in a foreign country has limited local relevance."
+      },
+      {
+        "event_id": 93,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "An insolvency lawsuit involving a major manufacturing facility in India carries significant economic and labor implications."
+      },
+      {
+        "event_id": 94,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Opinion commentary and student perspectives on international climate summits represent low news value."
+      },
+      {
+        "event_id": 95,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Potential new US tariffs targeting India have significant economic and trade policy consequences."
+      },
+      {
+        "event_id": 96,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "International trade policy probes and proposed tariffs have broad economic implications for global markets."
+      },
+      {
+        "event_id": 97,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Historical legal commentary regarding international human rights has limited direct local audience relevance."
+      },
+      {
+        "event_id": 98,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "A commentary piece discussing journalism versus content creation is primarily promotional and trivial."
+      },
+      {
+        "event_id": 99,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A firearm incident involving a student inside a school in Kerala is a critical local security and social development."
+      },
+      {
+        "event_id": 100,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Political commentary on foreign holiday traditions carries minimal news importance for general readers in India."
+      }
+    ],
+    "6": [
+      {
+        "event_id": 101,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Routine market commentary and forecasts for precious metals."
+      },
+      {
+        "event_id": 102,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Scientific development regarding electron behavior in metals with limited direct impact."
+      },
+      {
+        "event_id": 103,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "Military attack on a major economic tower causing casualties, with broad regional significance."
+      },
+      {
+        "event_id": 104,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "International space mission carrying multinational astronauts."
+      },
+      {
+        "event_id": 105,
+        "importance": "critical",
+        "relevance": "moderate",
+        "reason": "Mass displacement and conflict escalation in the DR Congo affecting millions."
+      },
+      {
+        "event_id": 106,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Protests regarding a detained student in East Jerusalem."
+      },
+      {
+        "event_id": 107,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "Significant political shift and diplomatic cooperation efforts concerning the Ukraine war."
+      },
+      {
+        "event_id": 108,
+        "importance": "high",
+        "relevance": "low",
+        "reason": "Large-scale transnational scam operations and deportations involving Indonesian nationals."
+      },
+      {
+        "event_id": 109,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Routine joint civil society statement on UN committee outcomes."
+      },
+      {
+        "event_id": 110,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Local preparations for a controlled explosion of an explosives stockpile in the US."
+      },
+      {
+        "event_id": 111,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "Commercial retail marketing and promotional campaign announcement."
+      },
+      {
+        "event_id": 112,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "US presidential award of the Medal of Freedom."
+      },
+      {
+        "event_id": 113,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Major crime incident involving a robbery and murder in Assam leading to a police encounter."
+      },
+      {
+        "event_id": 114,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Security and surveillance concerns involving regional geopolitical dynamics and India."
+      },
+      {
+        "event_id": 115,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Local governance and public health issue regarding irregular biomedical waste collection in Kochi."
+      },
+      {
+        "event_id": 116,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Policy change by Kochi Corporation regarding biomedical waste subsidies affecting local residents."
+      },
+      {
+        "event_id": 117,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A proposal for a mixed-gender cricket league planned for the future."
+      },
+      {
+        "event_id": 118,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Important stock market trading plan and index analysis for Nifty 50 and Bank Nifty impacting Indian investors."
+      },
+      {
+        "event_id": 119,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Major technological outage and Microsoft emergency response affecting widespread enterprise services."
+      },
+      {
+        "event_id": 120,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "Broad Asian stock market downturn driven by tariff threats and tech sector selloffs."
+      }
+    ],
+    "7": [
+      {
+        "event_id": 121,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Political commentary on a UK political figure has limited relevance to Indian readers."
+      },
+      {
+        "event_id": 122,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A corporate award for a global cryptocurrency infrastructure provider is of niche interest."
+      },
+      {
+        "event_id": 123,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "Ongoing political instability and unity talks breakdown in Israel carry broad international significance."
+      },
+      {
+        "event_id": 124,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "European security developments and hybrid warfare discussions have minimal direct impact in India."
+      },
+      {
+        "event_id": 125,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Diplomatic maneuvering regarding UN leadership positions is of general international interest."
+      },
+      {
+        "event_id": 126,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A rare medical case report from another country is primarily a human interest curiosity."
+      },
+      {
+        "event_id": 127,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "Ongoing casualty updates from the Russia-Ukraine war are of significant international importance."
+      },
+      {
+        "event_id": 128,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "A travel guide for visiting Singapore with children is promotional and routine."
+      },
+      {
+        "event_id": 129,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "High-level diplomatic communications involving Middle Eastern security and global leaders have wide significance."
+      },
+      {
+        "event_id": 130,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "A crime report and commentary regarding knife violence in Scotland has limited local relevance."
+      },
+      {
+        "event_id": 131,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Statements by prominent political figures regarding a senior national leader's health situation hold domestic political interest."
+      },
+      {
+        "event_id": 132,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Public remarks on reservations by a major tech executive have generated substantial domestic controversy and debate."
+      },
+      {
+        "event_id": 133,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Supreme Court proceedings concerning bail and legal precedents directly affect the national judicial landscape."
+      },
+      {
+        "event_id": 134,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "A road accident involving a sitting Member of Parliament is a notable domestic news event."
+      },
+      {
+        "event_id": 135,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Allegations and debates surrounding the delimitation exercise involve major national political restructuring."
+      },
+      {
+        "event_id": 136,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "A viral social media incident involving train berth sharing highlights a common travel issue."
+      },
+      {
+        "event_id": 137,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Local clashes and controversies involving temple festivals and police identity carry immediate domestic social relevance."
+      },
+      {
+        "event_id": 138,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Data regarding vacant postgraduate medical seats across major states significantly impacts the national healthcare and education sectors."
+      },
+      {
+        "event_id": 139,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Parliamentary debates and allegations of horse-trading regarding crucial constitutional and delimitation votes are of major national consequence."
+      },
+      {
+        "event_id": 140,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Proposed state legislative amendments concerning women working night shifts have direct and substantial relevance for readers in Kerala."
+      }
+    ],
+    "8": [
+      {
+        "event_id": 141,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "An association is seeking a welfare board for elephant workers in Kerala, which is a meaningful local labor and animal welfare development."
+      },
+      {
+        "event_id": 142,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A government medical college securing university affiliation for 100 MBBS seats is a significant public development for healthcare education in Kerala."
+      },
+      {
+        "event_id": 143,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "A student winning a college election through sign language campaigning highlights inclusive campus politics within Kerala."
+      },
+      {
+        "event_id": 144,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Kerala Vigilance stepping up an investigation against a political leader in a major contract scam involves significant public and political accountability."
+      },
+      {
+        "event_id": 145,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Political protests and plans to siege central government offices across Kerala represent a notable political development affecting the state."
+      },
+      {
+        "event_id": 146,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Adult SMA patients urging the Kerala government to scrap the age cap for free life-saving drugs is a matter of significant public health and humanitarian importance."
+      },
+      {
+        "event_id": 147,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A heated clash between the government and opposition in the Kerala Assembly over healthcare issues is a major political event."
+      },
+      {
+        "event_id": 148,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Kerala planning a unified waste authority and plastic recycling policy is a significant environmental and administrative development for the state."
+      },
+      {
+        "event_id": 149,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "A luxury cruise ship arriving from Kochi marks the start of the cruise season on the neighboring Karnataka coast with regional connections."
+      },
+      {
+        "event_id": 150,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Announcing a major technology conclave in Kochi is a meaningful business and tech development for the region."
+      },
+      {
+        "event_id": 152,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Protests by locals in Thrissur over transport issues along National Highway 66 are of direct local significance."
+      },
+      {
+        "event_id": 153,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "International diplomatic efforts to revive peace negotiations and address humanitarian aid in the Middle East carry broad global relevance."
+      },
+      {
+        "event_id": 154,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "A foreign court case involving an Indian-origin individual has limited direct relevance to general readers in India and Kerala."
+      },
+      {
+        "event_id": 155,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "Concerns over security gaps and troop reductions in Somalia primarily affect East African regional security."
+      },
+      {
+        "event_id": 156,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A postgraduate scholarship announcement at a foreign university is primarily an educational opportunity notice with low general news value."
+      },
+      {
+        "event_id": 157,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "The UN Security Council renewing sanctions against a militant group in Somalia is an international security development with limited local impact."
+      },
+      {
+        "event_id": 158,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "An airline resuming regional flights in East Africa has minimal relevance to a general audience in India."
+      },
+      {
+        "event_id": 159,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "Global oil market reactions to military escalations in the Strait of Hormuz carry broad economic relevance for energy-importing nations like India."
+      },
+      {
+        "event_id": 160,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "Bilateral defense cooperation talks between India and Tanzania are a notable national and diplomatic development."
+      },
+      {
+        "event_id": 161,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "UN reports regarding missing persons in Syria are of international humanitarian interest but have limited direct relevance to the local audience."
+      }
+    ],
+    "9": [
+      {
+        "event_id": 162,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Rwanda's administrative use of satellite data has limited relevance to Indian readers."
+      },
+      {
+        "event_id": 163,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Allegations of cross-voting and betrayal among prominent national political MPs during a major parliamentary vote are of high public interest."
+      },
+      {
+        "event_id": 164,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Supreme Court initiating suo motu contempt proceedings against a prominent lawyer holds significant legal and public relevance in India."
+      },
+      {
+        "event_id": 165,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "The achievement of first criticality by an Indian atomic power project unit is an important national milestone in energy and science."
+      },
+      {
+        "event_id": 166,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Passage of bills to expand parliament and redraw constituency boundaries in the Lok Sabha is a major national political development."
+      },
+      {
+        "event_id": 167,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "India entering the high human development category in UNDP's HDI ranking for the first time is a significant national socioeconomic milestone."
+      },
+      {
+        "event_id": 168,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Claims and counter-claims by senior political leaders in Parliament regarding intimidation during a major bill debate carry high national relevance."
+      },
+      {
+        "event_id": 169,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "The Kerala government issuing uniform hospital guidelines for unaccompanied patients is a meaningful welfare development directly relevant to the local audience."
+      },
+      {
+        "event_id": 170,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Unveiling a new state startup policy in Kerala is a notable economic development for local readers."
+      },
+      {
+        "event_id": 171,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "An opposition walkout in the Kerala Assembly following a denied adjournment motion is a standard yet meaningful state political event."
+      },
+      {
+        "event_id": 172,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "A political party urging the Tamil Nadu government to model its administrative service on Kerala's has moderate inter-state relevance."
+      },
+      {
+        "event_id": 173,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "The opening of the Revenue District School Kalolsavam in Thrissur is a meaningful cultural and social event for local readers."
+      },
+      {
+        "event_id": 174,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Demands for urgent action regarding toxic waste dumps in Thrissur address a significant local environmental and public health issue."
+      },
+      {
+        "event_id": 175,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Kochi Corporation opting for an overdraft due to zero state plan fund allotment is a notable municipal financial development."
+      },
+      {
+        "event_id": 176,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Developing the Kuttiyadi Coconut Development Park into a Centre of Excellence is a meaningful agricultural and economic development for Kerala."
+      },
+      {
+        "event_id": 177,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Winning regional design awards is a routine and minor development with limited broader public impact."
+      },
+      {
+        "event_id": 178,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "A private wedding planning company expanding its commercial operations into Kerala has low public news value."
+      },
+      {
+        "event_id": 179,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "General inquiries and compilations regarding holiday calendars and standard school open status are routine service announcements."
+      },
+      {
+        "event_id": 180,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Allegations of medical negligence and subsequent protests at a Kerala medical college hospital carry substantial local public interest."
+      },
+      {
+        "event_id": 181,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A sports investment initiative by international personalities lacks direct relevance or high public importance for general Indian readers."
+      }
+    ],
+    "10": [
+      {
+        "event_id": 182,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "A domestic cricket match result with limited broad public significance beyond sports fans."
+      },
+      {
+        "event_id": 183,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "The departure of a director of football at a major global Premier League club has widespread interest among football followers."
+      },
+      {
+        "event_id": 184,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Discussion regarding an IPL player's retirement impacts the franchise cricket landscape and Indian sporting discourse."
+      },
+      {
+        "event_id": 185,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A FIDE World Chess Championship featuring Indian grandmaster Gukesh Dommaraju carries major national and international sporting significance."
+      },
+      {
+        "event_id": 186,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A high-profile international sports umpire revealing severe threats received from fans touches on critical issues of sports security and fan behavior."
+      },
+      {
+        "event_id": 187,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Administrative oversight and criticism regarding a cricket board's reception protocol is of niche sporting interest."
+      },
+      {
+        "event_id": 188,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Leadership changes in the Indian Olympic Association are of high significance to the administration of sports in India."
+      },
+      {
+        "event_id": 189,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "A commodity market forecast for natural gas trading has standard financial relevance with limited direct impact on the general public."
+      },
+      {
+        "event_id": 190,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "Congressional scrutiny involving Nvidia's CEO concerning regulatory compliance and chip sales touches on major technology policy and global trade issues."
+      },
+      {
+        "event_id": 191,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A major shift in domestic automobile sales leadership highlights significant economic and industrial trends within India."
+      },
+      {
+        "event_id": 192,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A massive multi-billion rupee capital infusion into Air India by Singapore Airlines is a critical business development for Indian aviation."
+      },
+      {
+        "event_id": 193,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Amazon shutting down its Kindle e-book store and subscription services in India directly impacts digital consumers nationwide."
+      },
+      {
+        "event_id": 194,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Routine commodity futures market updates carry limited relevance for the general audience."
+      },
+      {
+        "event_id": 195,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "A major multi-billion rupee corporate asset sale cancellation by Tata Steel has substantial economic and market implications."
+      },
+      {
+        "event_id": 196,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Monthly vehicle sales figures for a specific manufacturer represent routine industry reporting."
+      },
+      {
+        "event_id": 197,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Leaks and early rumors regarding unreleased consumer electronics are speculative and lack established factual weight."
+      },
+      {
+        "event_id": 198,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A specialized promotional article about scientific laboratory equipment is of minimal general news interest."
+      },
+      {
+        "event_id": 199,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A routine software feature update for a commercial fitness wearable is primarily product promotional news."
+      },
+      {
+        "event_id": 200,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "Standard regulatory certification filings for upcoming consumer smartphones are routine industry announcements."
+      },
+      {
+        "event_id": 201,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Scientific advancements in biocomputing and human neuron hardware represent noteworthy technological progress."
+      }
+    ],
+    "11": [
+      {
+        "event_id": 202,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Leak of mobile phone color options is a minor routine product rumor."
+      },
+      {
+        "event_id": 203,
+        "importance": "high",
+        "relevance": "moderate",
+        "reason": "A CMS vulnerability exploited in the wild and added to CISA KEV poses significant cybersecurity risks."
+      },
+      {
+        "event_id": 204,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Gaming company plans for future content expansions are of interest primarily to gaming enthusiasts."
+      },
+      {
+        "event_id": 205,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Commercial partnerships between major tech and media companies for AI assistants represent meaningful industry developments."
+      },
+      {
+        "event_id": 206,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Repetition of gaming development plans with limited general public news value."
+      },
+      {
+        "event_id": 207,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A local academic talk on astronomy has limited regional or national impact."
+      },
+      {
+        "event_id": 208,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "Specialized academic research in gas sensing is primarily of interest to niche scientific fields."
+      },
+      {
+        "event_id": 209,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "An analytical review on food testing methodology is a routine academic or industry report."
+      },
+      {
+        "event_id": 210,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Research review on gut microbiome advances offers meaningful insights into future health diagnostics."
+      },
+      {
+        "event_id": 211,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Technical difficulties affecting multiple active space missions are notable scientific and operational developments."
+      },
+      {
+        "event_id": 212,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A general science curiosity topic about ice friction is routine educational content."
+      },
+      {
+        "event_id": 213,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A viral photography item featuring the Himalayas captured on a smartphone has minimal substantive news value."
+      },
+      {
+        "event_id": 214,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "Testing of new in-space robotic welding technology on the ISS is a significant aerospace technology advancement."
+      },
+      {
+        "event_id": 215,
+        "importance": "moderate",
+        "relevance": "low",
+        "reason": "A methodological research paper on clustering seismic data is primarily academic."
+      },
+      {
+        "event_id": 216,
+        "importance": "low",
+        "relevance": "low",
+        "reason": "A routine cargo spacecraft launch to orbit."
+      },
+      {
+        "event_id": 217,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "General guidance on distance education options for working professionals is useful but routine."
+      },
+      {
+        "event_id": 218,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Details on government overseas scholarships for scheduled tribe students carry high public significance and relevance for students in India."
+      },
+      {
+        "event_id": 219,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "SEBI statements on the massive scale and necessary governance of REITs and InvITs have substantial economic relevance for investors in India."
+      },
+      {
+        "event_id": 220,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "A tourism and travel feature on a heritage destination developing adventure sports."
+      },
+      {
+        "event_id": 221,
+        "importance": "minimal",
+        "relevance": "low",
+        "reason": "A lifestyle listicle suggesting baby names is promotional or trivial in news value."
+      }
+    ],
+    "12": [
+      {
+        "event_id": 222,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "President Droupadi Murmu attending the Hornbill Festival in Nagaland is a notable national cultural event."
+      },
+      {
+        "event_id": 223,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "The Koshala Literature Festival in Lucknow is a meaningful cultural development within India."
+      },
+      {
+        "event_id": 224,
+        "importance": "low",
+        "relevance": "moderate",
+        "reason": "An article highlighting an individual travel storyteller focusing on Indian roads and mobility."
+      },
+      {
+        "event_id": 225,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "A cultural feature exploring the significance of silver jewellery in the Meghwal community of Rajasthan."
+      },
+      {
+        "event_id": 226,
+        "importance": "high",
+        "relevance": "high",
+        "reason": "Prime Minister Narendra Modi paying public tribute to cultural icon Bharat Ratna Dr Bhupen Hazarika."
+      },
+      {
+        "event_id": 227,
+        "importance": "moderate",
+        "relevance": "moderate",
+        "reason": "An Indian business founder being felicitated in Abu Dhabi highlighting international bilateral ties."
+      },
+      {
+        "event_id": 228,
+        "importance": "moderate",
+        "relevance": "high",
+        "reason": "Retrospective coverage on the cinematic legacy of Bhupen Hazarika as birth centenary celebrations conclude."
+      }
+    ]
+  }
+}

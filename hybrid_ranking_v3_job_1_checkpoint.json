@@ -1,0 +1,3159 @@
+{
+  "signature": "892da46b05a992dcc4eff8aa47ae58fe8b255fc96546a76fd62a6c4108ee0106",
+  "batches": {
+    "1": [
+      {
+        "event_id": 1,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Kerala Tourism launches community-led sustainable tourism trails in Wayanad, highlighting local heritage, agriculture, and economic challenges."
+      },
+      {
+        "event_id": 2,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          },
+          {
+            "category": "Education",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A serious security and safety incident involving a firearm at a government school in Palakkad district, Kerala."
+      },
+      {
+        "event_id": 3,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Political friction and coalition dynamics within the Kerala political landscape regarding the UDF government."
+      },
+      {
+        "event_id": 4,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Discussion surrounding the Kerala Infrastructure Investment Fund Board and fiscal federalism concerns."
+      },
+      {
+        "event_id": 5,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Kerala state government seeks central intervention with oil companies regarding pure petrol supply for ethanol testing."
+      },
+      {
+        "event_id": 6,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          }
+        ],
+        "reason": "RSP political party staking claim to a cabinet-rank equivalent post within Kerala state politics."
+      },
+      {
+        "event_id": 7,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Intra-party infighting within the Congress party in Kerala involving public accusations between MPs."
+      },
+      {
+        "event_id": 8,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          },
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Legal sentencing update regarding the hacker responsible for the Rockstar Games GTA 6 leaks."
+      },
+      {
+        "event_id": 9,
+        "importance": "minimal",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A gaming walkthrough guide and checklist for completing Grand Theft Auto VI."
+      },
+      {
+        "event_id": 10,
+        "importance": "minimal",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A promotional gaming guide highlighting Easter eggs and secrets in a video game."
+      },
+      {
+        "event_id": 11,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Industry supply chain rumors and pipeline reports detailing upcoming Apple device releases through 2027."
+      },
+      {
+        "event_id": 12,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Speculative consumer tech report concerning upcoming affordable Apple products potentially targeting Indian buyers."
+      },
+      {
+        "event_id": 13,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Education",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Routine diplomatic discussions between India and Cyprus regarding higher education and research partnerships."
+      },
+      {
+        "event_id": 14,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Education",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Follow-up bilateral talks between Indian and Cypriot officials to operationalize a higher education memorandum of understanding."
+      },
+      {
+        "event_id": 15,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          },
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Financial commentary discussing India's currency movements, economic reforms, and structural growth."
+      },
+      {
+        "event_id": 16,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "low"
+          },
+          {
+            "category": "Education",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Social media discourse and personal comparison regarding taxation and public benefits in Norway versus India."
+      },
+      {
+        "event_id": 17,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A webinar discussion highlighting women-led heritage preservation and indigenous knowledge practices in Kerala."
+      },
+      {
+        "event_id": 18,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Local residents in Kozhikode demanding tighter safety regulations and restrictions on beach nightlife."
+      },
+      {
+        "event_id": 19,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          },
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Screening of a digitally restored 1963 Bengali classic film at an international film festival in India."
+      },
+      {
+        "event_id": 20,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          },
+          {
+            "category": "Kerala",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Gokulam Kerala FC plays a draw match in the Indian Women's League (IWL)."
+      }
+    ],
+    "2": [
+      {
+        "event_id": 21,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Routine administrative action involving the revocation of an engineer's suspension following a power disruption in Kannur."
+      },
+      {
+        "event_id": 22,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Cyber police filing an FIR regarding fake TDS claims resulting in a significant financial loss to the income tax department in Kochi."
+      },
+      {
+        "event_id": 23,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Statements by a former Pakistani provincial chief minister calling for improved peace and relations between India and Pakistan."
+      },
+      {
+        "event_id": 24,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Annual Karthigai Deepam festival celebrations drawing large crowds in Tamil Nadu amidst local controversy."
+      },
+      {
+        "event_id": 25,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Unconfirmed leaks concerning CAD files and potential design changes for future Apple iPhone models."
+      },
+      {
+        "event_id": 26,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "low"
+          },
+          {
+            "category": "Sports",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Telangana Tourism expanding bus routes ahead of regional sports games."
+      },
+      {
+        "event_id": 27,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "high"
+          }
+        ],
+        "reason": "An analytical commentary discussing the implications of delegating tasks to autonomous technical agents and maintaining oversight."
+      },
+      {
+        "event_id": 28,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Traditional celebrations and lighting displays along the ghats of Varanasi for Kartik Purnima."
+      },
+      {
+        "event_id": 29,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Scientific use of an Arctic laser station and satellites to measure environmental changes in ice and sea levels."
+      },
+      {
+        "event_id": 30,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Emergency medical intervention successfully saving cardiac arrest patients during the Sabarimala pilgrimage in Kerala."
+      },
+      {
+        "event_id": 31,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Kerala High Court decision declining to interfere with the state government's reconstitution of the Waqf Board."
+      },
+      {
+        "event_id": 32,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Internal political factional statements within Kerala Congress leadership."
+      },
+      {
+        "event_id": 33,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A historic record-breaking batting performance by an Indian cricketer in an international age-group tournament match."
+      },
+      {
+        "event_id": 34,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Diplomatic discourse regarding bilateral relations and the Eminent Persons Group report between India and Nepal."
+      },
+      {
+        "event_id": 35,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "A law enforcement arrest linked to counter-terrorism operations and the online radicalisation of youths."
+      },
+      {
+        "event_id": 36,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Reported plans by the United States to impose new tariffs affecting India and other major trading economies."
+      },
+      {
+        "event_id": 37,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          },
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Record-breaking global commercial launch figures for a major entertainment software product."
+      },
+      {
+        "event_id": 38,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Education",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The arrest of a school teacher following serious criminal allegations involving extortion and academic coercion of a student."
+      },
+      {
+        "event_id": 39,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Police arrests following a severe violent crime case involving a gang-rape allegation in New Delhi."
+      },
+      {
+        "event_id": 40,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Judicial appointment procedures involving the Supreme Court Collegium proposing a new High Court Chief Justice."
+      }
+    ],
+    "3": [
+      {
+        "event_id": 41,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The State Food Commission visited tribal settlements in Vithura to assess public distribution system access and school meals, directly impacting the local community."
+      },
+      {
+        "event_id": 42,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A report on Dev Deepawali in Kashi highlighting cultural heritage and economic linkages promoted by the government."
+      },
+      {
+        "event_id": 43,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A report covering a reported management rift involving footballer Jamal Musiala and Bayern Munich."
+      },
+      {
+        "event_id": 44,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Education",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Kerala's policy initiative to pilot lighter school bags limited to 10% of student body weight using digital learning."
+      },
+      {
+        "event_id": 45,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A viral human-interest story about a Japanese couple getting remarried in a traditional Hindu wedding in Lucknow."
+      },
+      {
+        "event_id": 46,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Discussion on the proposed Thiruvananthapuram-Kannur semi-high-speed rail corridor funding and solar power integration by Sreedharan."
+      },
+      {
+        "event_id": 47,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A gaming update regarding cloud streaming availability for GTA 6 on PlayStation platforms."
+      },
+      {
+        "event_id": 48,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Lineup announcement for the Real Madrid versus PSV Eindhoven Champions League match."
+      },
+      {
+        "event_id": 49,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Nvidia CEO Jensen Huang publicly apologizing to staff for code of conduct violations following his comeback."
+      },
+      {
+        "event_id": 50,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Astronomers detecting a star's final thermonuclear pulse using ALMA observations, contributing to astrophysical understanding."
+      },
+      {
+        "event_id": 51,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Live coverage of the World Chess Championship match between Gukesh and Sindarov in Geneva."
+      },
+      {
+        "event_id": 52,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "NASA's call for private sector ideas to service or safely deorbit the Hubble Space Telescope before reentry."
+      },
+      {
+        "event_id": 53,
+        "importance": "minimal",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A minor disciplinary mention regarding Jules Kounde arriving late for a meeting at Barcelona."
+      },
+      {
+        "event_id": 54,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Kerala High Court denying pre-arrest bail to a former housing society president in a multi-crore misappropriation case."
+      },
+      {
+        "event_id": 55,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Announcement of the 16th Chandigarh National Crafts Mela celebrating Indian folk traditions and heritage."
+      },
+      {
+        "event_id": 56,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Ben Stokes and international players registering for the IPL 2027 auction."
+      },
+      {
+        "event_id": 57,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Education",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Academic machine-learning study predicting internet addiction among university students using personality traits."
+      },
+      {
+        "event_id": 58,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Kerala government confirmation to the High Court regarding tender procedures for a licence-printing contract awarded to ITI Ltd."
+      },
+      {
+        "event_id": 59,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Commentary by Jolyon Palmer analyzing Max Verstappen's driving moves against George Russell in Las Vegas."
+      },
+      {
+        "event_id": 60,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Kerala government assurance to the High Court regarding measures to minimize the environmental impact of a sunken container ship off the coast."
+      }
+    ],
+    "4": [
+      {
+        "event_id": 61,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "The Indian Coast Guard successfully rescued a Filipino national who suffered a stroke at sea, bringing him to Kochi for medical care."
+      },
+      {
+        "event_id": 62,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The suspension of free food kit supplies and palliative care medicine kits in Kochi due to fund cuts highlights local welfare challenges."
+      },
+      {
+        "event_id": 63,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Manchester United plans to raise concerns regarding a refereeing decision involving player Leny Yoro."
+      },
+      {
+        "event_id": 64,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Scientists discovered an ancient five-million-year-old coral atoll beneath the Atlantic Ocean, confirming a decades-old scientific theory."
+      },
+      {
+        "event_id": 65,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Major streaming services are offering steep Black Friday discounts to attract consumers."
+      },
+      {
+        "event_id": 66,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Real Madrid secured a dominant 5-1 victory over PSV Eindhoven in football competition."
+      },
+      {
+        "event_id": 67,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The Shiromani Akali Dal and BJP renewed their political alliance in Punjab ahead of upcoming assembly polls following a six-year split."
+      },
+      {
+        "event_id": 68,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Scientific predictions indicate that rising global average temperatures will significantly increase thunderstorm and lightning activity."
+      },
+      {
+        "event_id": 69,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Astronomers used James Webb Telescope data to observe a rare stellar merger in the Andromeda Galaxy where an ageing star swallowed its companion."
+      },
+      {
+        "event_id": 70,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Former Bangladesh Prime Minister Sheikh Hasina announced plans to return home, while Dhaka signals extradition requirements."
+      },
+      {
+        "event_id": 71,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Arsenal and Borussia Dortmund played to a 1-1 draw in a Champions League football match."
+      },
+      {
+        "event_id": 72,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Fifteen-year-old Indian cricket prodigy Vaibhav Sooryavanshi scored a remarkable 204 runs off 53 balls for India A against the UAE."
+      },
+      {
+        "event_id": 73,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "A delegation of Chinese doctors visited Hyderabad to build medical ties, explore India's healthcare system, and revive historical exchanges."
+      },
+      {
+        "event_id": 74,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Archaeologists in Mexico discovered a 13,000-year-old human skeleton alongside mammoth fossils, confirming early human habitation."
+      },
+      {
+        "event_id": 75,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Actor and author Vani Tripathi Tikoo was awarded the prestigious National Kalidas Samman for theatre at the Kalidas Festival."
+      },
+      {
+        "event_id": 76,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Indian equity markets declined due to profit booking, with various prominent companies making corporate announcements affecting stock performance."
+      },
+      {
+        "event_id": 77,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Indian markets face potential international spillover effects following global sell-offs, though domestic support levels remain active."
+      },
+      {
+        "event_id": 78,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "An RTI-based investigation revealed significant communications and meetings regarding the potential public listing of Tata Sons."
+      },
+      {
+        "event_id": 79,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Broadening food inflation in India is increasingly squeezing household budgets and impacting consumer purchasing power nationwide."
+      },
+      {
+        "event_id": 80,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Indian stock indices face weak market outlooks and corrective pressure following significant recent declines driven by profit-booking."
+      }
+    ],
+    "5": [
+      {
+        "event_id": 81,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "An astronomical event announcement about an upcoming supermoon, offering general scientific interest."
+      },
+      {
+        "event_id": 82,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "A serious crime incident involving arrests in New Delhi, carrying significant public safety implications nationally."
+      },
+      {
+        "event_id": 83,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          }
+        ],
+        "reason": "A routine stock market watchlist previewing specific companies in focus for trading sessions."
+      },
+      {
+        "event_id": 84,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Science",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Education",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Kannur University's initiative to build a marine microbe collection for drug discovery highlights regional academic research and scientific progress."
+      },
+      {
+        "event_id": 85,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Significant market drop in gold prices leading to rising NPAs and RBI cautions for gold loan NBFCs, impacting the broader economy."
+      },
+      {
+        "event_id": 86,
+        "importance": "minimal",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A promotional report covering a corporate pavilion visit at an international trade exhibition."
+      },
+      {
+        "event_id": 87,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Political developments in Israel regarding coalition building and government formation."
+      },
+      {
+        "event_id": 88,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "An extraordinary violent incident involving a stabbing spree inside a police station in Delhi, raising serious law and order concerns."
+      },
+      {
+        "event_id": 89,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "A heinous crime involving a toddler in Gujarat, sparking major national outrage and legal action."
+      },
+      {
+        "event_id": 90,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          },
+          {
+            "category": "Science",
+            "relevance": "high"
+          }
+        ],
+        "reason": "China's successful space mission launch carrying the first foreign astronaut to its space station marks a notable milestone in international space cooperation."
+      },
+      {
+        "event_id": 91,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Corporate leadership updates and market uncertainties surrounding Nvidia's CEO and tech governance."
+      },
+      {
+        "event_id": 92,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Public consultation called by ministers on potential legal policy changes regarding the age of consent."
+      },
+      {
+        "event_id": 93,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "An insolvency lawsuit filed against Foxconn in India over vendor dues, highlighting legal and commercial disputes in manufacturing."
+      },
+      {
+        "event_id": 94,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Reflections on youth participation and advocacy at the COP31 global climate conference."
+      },
+      {
+        "event_id": 95,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Reports regarding potential new US tariffs targeting Indian exports, posing significant international trade and economic implications for India."
+      },
+      {
+        "event_id": 96,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "high"
+          }
+        ],
+        "reason": "United States trade policy actions proposing new country-tailored tariffs following excess industrial capacity probes."
+      },
+      {
+        "event_id": 97,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Legal perspectives and documentation efforts regarding international human rights and justice for the Rohingya."
+      },
+      {
+        "event_id": 98,
+        "importance": "low",
+        "categories": [],
+        "reason": "An opinion piece or promotional commentary on the state of journalism versus automated content."
+      },
+      {
+        "event_id": 99,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          },
+          {
+            "category": "Education",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A dangerous firearm incident inside a school in Palakkad, Kerala, causing student injury and raising serious local and educational safety concerns."
+      },
+      {
+        "event_id": 100,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Political commentary and reporting on US presidential events and administration status following elections."
+      }
+    ],
+    "6": [
+      {
+        "event_id": 101,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Market forecast showing precious metals retreating due to falling risk appetite."
+      },
+      {
+        "event_id": 102,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Scientific observation of spatial confinement of free electrons in a metal represents an important physics finding."
+      },
+      {
+        "event_id": 103,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "An attack on a sovereign wealth fund tower in Saudi Arabia by an Iran-backed group carries significant geopolitical and security consequences."
+      },
+      {
+        "event_id": 104,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "China launches a space mission carrying multinational crew members, marking a notable aerospace development."
+      },
+      {
+        "event_id": 105,
+        "importance": "critical",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Mass displacement of 8.2 million people due to escalating armed conflict in DR Congo indicates a major humanitarian crisis."
+      },
+      {
+        "event_id": 106,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Education",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Protests demanding the release of a detained university student highlight human rights concerns in East Jerusalem."
+      },
+      {
+        "event_id": 107,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "A significant diplomatic shift in European relations as Ukraine and Hungary signal a new era of cooperation."
+      },
+      {
+        "event_id": 108,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Significant rise in transnational scam operations involving citizens abroad highlights a growing cross-border crime issue."
+      },
+      {
+        "event_id": 109,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A routine joint civil society statement following UN committee outcomes."
+      },
+      {
+        "event_id": 110,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Local residents prepare for a major controlled explosives detonation with potential community impact."
+      },
+      {
+        "event_id": 111,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A retail company launching a regional festive marketing campaign."
+      },
+      {
+        "event_id": 112,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Political news regarding the awarding of the Medal of Freedom to a high-profile figure."
+      },
+      {
+        "event_id": 113,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Crime and police encounter incident in Assam involving murder suspects."
+      },
+      {
+        "event_id": 114,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Reports on satellite surveillance capabilities regarding India raise national security and strategic awareness."
+      },
+      {
+        "event_id": 115,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Irregular biomedical waste collection affects residents in Kochi, prompting mayoral directives."
+      },
+      {
+        "event_id": 116,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Kochi Corporation policy change regarding biomedical waste subsidies impacts local municipal administration and fee structures."
+      },
+      {
+        "event_id": 117,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Plans and aspirations for developing a mixed-gender cricket league format."
+      },
+      {
+        "event_id": 118,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Market analysis and trading plans for Indian stock indices following profit booking."
+      },
+      {
+        "event_id": 119,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Microsoft declaring a 'Code Red' following a historic outage signals major reliability and corporate tech challenges."
+      },
+      {
+        "event_id": 120,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Asian stocks tumbling due to fresh US tariff threats and a fading tech rally impacts global financial markets."
+      }
+    ],
+    "7": [
+      {
+        "event_id": 121,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Political commentary regarding UK politics and Andy Burnham's positioning."
+      },
+      {
+        "event_id": 122,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Technology",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A stablecoin provider winning a corporate governance and compliance award."
+      },
+      {
+        "event_id": 123,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Political crisis in Israel as unity talks break down and the prime minister calls for a rally."
+      },
+      {
+        "event_id": 124,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Reports highlighting hybrid warfare tactics involving digital databases and mapping in Europe."
+      },
+      {
+        "event_id": 125,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Diplomatic developments concerning the race for the next UN leadership position."
+      },
+      {
+        "event_id": 126,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Medical case of a rare fetus-like growth discovered in a young boy in Pakistan."
+      },
+      {
+        "event_id": 127,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Ongoing updates regarding estimated casualties in the Russia-Ukraine war."
+      },
+      {
+        "event_id": 128,
+        "importance": "minimal",
+        "categories": [],
+        "reason": "Travel and tourism guide for visiting Singapore with children."
+      },
+      {
+        "event_id": 129,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Diplomatic phone call discussing regional security threats involving Israel and the US."
+      },
+      {
+        "event_id": 130,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Discussion on youth knife crime and safety concerns in Scotland."
+      },
+      {
+        "event_id": 131,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Political claims and counter-claims regarding Sharad Pawar's hospital stay."
+      },
+      {
+        "event_id": 132,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "low"
+          },
+          {
+            "category": "Technology",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Controversy sparked by remarks on reservations made by Palantir's CTO."
+      },
+      {
+        "event_id": 133,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Supreme Court notice issued regarding a bail plea and forensic examination procedures."
+      },
+      {
+        "event_id": 134,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Car crash involving a Member of Parliament in Nagpur."
+      },
+      {
+        "event_id": 135,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Political allegations regarding the proposed delimitation exercise in India."
+      },
+      {
+        "event_id": 136,
+        "importance": "minimal",
+        "categories": [],
+        "reason": "A viral train passenger dispute regarding a reserved berth."
+      },
+      {
+        "event_id": 137,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Local",
+            "relevance": "moderate"
+          },
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Local religious festival dispute involving police intervention in Mangaluru."
+      },
+      {
+        "event_id": 138,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Education",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Data release concerning vacant postgraduate medical seats across major Indian states."
+      },
+      {
+        "event_id": 139,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Intense parliamentary debates and allegations of horse-trading surrounding the delimitation and reservation bills."
+      },
+      {
+        "event_id": 140,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Education",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Proposed legislative amendments in Kerala to permit night shifts for women workers with specific safety requirements."
+      }
+    ],
+    "8": [
+      {
+        "event_id": 141,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "The Kerala State Elephant Lovers' Association is urging the government to form a welfare board for workers in the elephant sector, highlighting labor and animal welfare concerns specific to the state."
+      },
+      {
+        "event_id": 142,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Education",
+            "relevance": "high"
+          }
+        ],
+        "reason": "K Karunakaran Government Medical College has secured KUHS affiliation for 100 MBBS seats, representing an important development for medical education infrastructure in Kerala."
+      },
+      {
+        "event_id": 143,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Education",
+            "relevance": "high"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A Kerala college student won a campus election using sign language, highlighting inclusive participation and accessibility in student politics."
+      },
+      {
+        "event_id": 144,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Kerala Vigilance stepped up a probe involving a Left leader and government contracts in Kannur, marking a notable development in state public affairs and anti-corruption efforts."
+      },
+      {
+        "event_id": 145,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "The CPI is launching protests across Kerala targeting Central government offices over national policies, reflecting regional political mobilization against federal actions."
+      },
+      {
+        "event_id": 146,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Adult SMA patients in Kerala are urging the government to scrap the 12-year age cap for free life-saving drugs, highlighting critical public healthcare policy debates within the state."
+      },
+      {
+        "event_id": 147,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Kerala's government and opposition clashed in the Assembly over public healthcare issues and infant deaths, representing a notable event in state legislative politics."
+      },
+      {
+        "event_id": 148,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Kerala is planning a unified waste authority and a new plastic recycling policy to improve waste management across the state."
+      },
+      {
+        "event_id": 149,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A luxury cruise ship's maiden call on the Karnataka coast marks the start of the regional cruise tourism season, with minor connections to neighboring coastal traffic."
+      },
+      {
+        "event_id": 150,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Techspectations 2027, Kerala's major technology conclave hosted in Kochi, represents a significant event for the technology sector and regional intellectual engagement."
+      },
+      {
+        "event_id": 152,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Local",
+            "relevance": "high"
+          },
+          {
+            "category": "Kerala",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Protests erupted in Thrissur as buses bypassed designated service roads along National Highway 66, causing local disruption and police intervention."
+      },
+      {
+        "event_id": 153,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Qatar is actively working to revive US-Iran peace negotiations while pushing for humanitarian aid in Gaza, representing a major diplomatic development in Middle Eastern geopolitics."
+      },
+      {
+        "event_id": 154,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A UK court trial regarding a domestic murder involving an Indian-origin dentist is a localized legal proceeding with limited broader public significance."
+      },
+      {
+        "event_id": 155,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Kenya has warned of potential security gaps due to the reduction of African Union forces in Somalia, highlighting regional security challenges in East Africa."
+      },
+      {
+        "event_id": 156,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Education",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "The London School of Economics is offering a fully funded executive scholarship for public sector professionals worldwide, presenting a notable educational opportunity."
+      },
+      {
+        "event_id": 157,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The UN Security Council's renewal of sanctions against Al-Shabaab in Somalia represents an important international multilateral security measure."
+      },
+      {
+        "event_id": 158,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          },
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Jambojet resuming daily flights between Nairobi and Entebbe marks a routine commercial airline route expansion within East Africa."
+      },
+      {
+        "event_id": 159,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Global oil markets shrugging off US-Iran military escalation in the Strait of Hormuz illustrates important macroeconomic trends regarding commodity pricing and geopolitical risk."
+      },
+      {
+        "event_id": 160,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Technology",
+            "relevance": "low"
+          }
+        ],
+        "reason": "India and Tanzania held bilateral defense cooperation talks in Jaipur covering new areas like drones and medical collaboration, reflecting expanding diplomatic and defense ties."
+      },
+      {
+        "event_id": 161,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The UN's focus on the search for 250,000 missing people in Syria highlights a critical humanitarian and transitional justice issue essential for regional stability and peace."
+      }
+    ],
+    "9": [
+      {
+        "event_id": 162,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          },
+          {
+            "category": "Science",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Technology",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Rwanda's expanded use of satellite data and geospatial technology for national development highlights important international applications of space science."
+      },
+      {
+        "event_id": 163,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Internal political accusations among Trinamool Congress MPs regarding cross-voting provide insight into national legislative dynamics."
+      },
+      {
+        "event_id": 164,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Supreme Court initiating suo motu contempt proceedings against an advocate for defying hearing clip prohibitions raises significant legal and constitutional questions."
+      },
+      {
+        "event_id": 165,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          },
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "The Rajasthan Atomic Power Project achieving first criticality marks an important milestone for India's nuclear energy capacity."
+      },
+      {
+        "event_id": 166,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Lok Sabha passing bills to expand parliament and redraw constituency boundaries represents a major structural change in Indian governance."
+      },
+      {
+        "event_id": 167,
+        "importance": "critical",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          },
+          {
+            "category": "Education",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "India entering the high human development category in the UNDP's HDI ranking for the first time is a milestone of exceptional national significance."
+      },
+      {
+        "event_id": 168,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Allegations of political threats in parliament during the Delimitation Bill debate highlight contentious national legislative proceedings."
+      },
+      {
+        "event_id": 169,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The Kerala government issuing uniform guidelines for hospital patient care directly impacts public health administration in the state."
+      },
+      {
+        "event_id": 170,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Kerala unveiling a new start-up policy focused on growth capital and accelerators is an important development for the state's economy and innovation sector."
+      },
+      {
+        "event_id": 171,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "An opposition walkout in the Kerala Assembly following the denial of an adjournment motion is a routine political disagreement."
+      },
+      {
+        "event_id": 172,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A political party in Tamil Nadu urging the creation of a state administrative service modeled after Kerala's is primarily of regional administrative interest."
+      },
+      {
+        "event_id": 173,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The opening of the Revenue District School Kalolsavam in Thrissur is a vibrant cultural event of local and regional significance."
+      },
+      {
+        "event_id": 174,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Demands for urgent action regarding hazardous industrial waste deposits in Thrissur address critical local environmental and health concerns."
+      },
+      {
+        "event_id": 175,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Kochi Corporation's reliance on an overdraft due to zero state plan fund allocation highlights municipal financial challenges."
+      },
+      {
+        "event_id": 176,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Science",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Developing the Kuttiyadi Coconut Development Park in Kozhikode into a Centre of Excellence supports regional agricultural research and value addition."
+      },
+      {
+        "event_id": 177,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A design firm winning silver awards at the IIID Kerala Design Awards 2026 is a notable achievement in regional architecture."
+      },
+      {
+        "event_id": 178,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Business",
+            "relevance": "high"
+          }
+        ],
+        "reason": "A wedding planning platform expanding its operations into Kerala after crossing significant booking milestones reflects commercial expansion."
+      },
+      {
+        "event_id": 179,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "low"
+          },
+          {
+            "category": "Education",
+            "relevance": "low"
+          }
+        ],
+        "reason": "General inquiries about school openings and upcoming holiday long weekends are routine calendar announcements."
+      },
+      {
+        "event_id": 180,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Kerala",
+            "relevance": "high"
+          },
+          {
+            "category": "Local",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Allegations of medical negligence and subsequent protests at Kannur Medical College Hospital highlight important local public healthcare issues."
+      },
+      {
+        "event_id": 181,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Investments in women's sports initiatives provide an update on sports empowerment programs."
+      }
+    ],
+    "10": [
+      {
+        "event_id": 182,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          }
+        ],
+        "reason": "A routine cricket match result involving domestic league play, holding limited broader significance beyond sports enthusiasts."
+      },
+      {
+        "event_id": 183,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "low"
+          }
+        ],
+        "reason": "The departure of a high-profile football club's director of football is a meaningful development within professional sports governance."
+      },
+      {
+        "event_id": 184,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Discussions surrounding an international player's retirement from the IPL and its impact on franchise planning provide insight into cricket economics and administration."
+      },
+      {
+        "event_id": 185,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          }
+        ],
+        "reason": "An ongoing world championship match between top international chess grandmasters holds substantial interest for sports followers."
+      },
+      {
+        "event_id": 186,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Severe abuse and death threats directed at an international sports official following national team outcomes highlight critical behavioral issues in sports fandom."
+      },
+      {
+        "event_id": 187,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Sports",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Administrative oversight and subsequent criticism regarding the welcoming of emerging sports teams in Sri Lanka."
+      },
+      {
+        "event_id": 188,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          },
+          {
+            "category": "Sports",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Leadership changes within the Indian Olympic Association carry significant weight for national sports governance and administration."
+      },
+      {
+        "event_id": 189,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Fluctuations in natural gas prices due to weather forecasts reflect important ongoing trends in commodity markets and energy economics."
+      },
+      {
+        "event_id": 190,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "International",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A major technology CEO facing lawmakers regarding regulatory compliance and chip sales touches on critical international trade and technology governance issues."
+      },
+      {
+        "event_id": 191,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Automotive sales shifts indicating a change in market leadership for SUV sales in India provide useful insight into domestic consumer markets."
+      },
+      {
+        "event_id": 192,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A substantial capital infusion by an international airline into a major Indian carrier is a significant development in aviation business and international investment."
+      },
+      {
+        "event_id": 193,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          },
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A major multinational technology platform shutting down a distinct digital retail and subscription service in India impacts local digital consumers."
+      },
+      {
+        "event_id": 194,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Routine updates on natural gas futures and market reactions to weather forecasts."
+      },
+      {
+        "event_id": 195,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A massive corporate restructuring and cancellation of a high-value asset sale by a major industrial conglomerate reflects significant national corporate dynamics."
+      },
+      {
+        "event_id": 196,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Business",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Monthly sales performance data for a specific motorcycle manufacturer."
+      },
+      {
+        "event_id": 197,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Leaks and early disclosures about upcoming flagship consumer technology products give insight into industry manufacturing and pricing trends."
+      },
+      {
+        "event_id": 198,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Advancements in scientific instrumentation and spectroscopy tools contribute to technical learning and research capabilities."
+      },
+      {
+        "event_id": 199,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "high"
+          },
+          {
+            "category": "Sports",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A software feature update for a commercial fitness tracking band providing automated exercise detection."
+      },
+      {
+        "event_id": 200,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          },
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Standard regulatory compliance certification for an upcoming consumer electronics product in India."
+      },
+      {
+        "event_id": 201,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Cutting-edge research and commercial hardware development utilizing human neurons for computing represent a major frontier in biocomputing and scientific exploration."
+      }
+    ],
+    "11": [
+      {
+        "event_id": 202,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Database leaks regarding upcoming flagship smartphone color options offer routine consumer product information without major technical breakthroughs."
+      },
+      {
+        "event_id": 203,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "high"
+          }
+        ],
+        "reason": "A critical security vulnerability in a widely used CMS being actively exploited and added to the CISA KEV list requires urgent administrative action."
+      },
+      {
+        "event_id": 204,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Industry plans for faster gaming content expansions represent routine corporate strategy within the entertainment sector."
+      },
+      {
+        "event_id": 205,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Technology",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Commercial partnerships between major tech and media companies highlight ongoing developments in artificial intelligence assistant capabilities and content licensing."
+      },
+      {
+        "event_id": 206,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "Design philosophy commentary on a major video game release offers minor insight into entertainment development strategies."
+      },
+      {
+        "event_id": 207,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "Education",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "An academic astronomical talk organized by a premier research institute contributes meaningfully to scientific awareness and higher education engagement."
+      },
+      {
+        "event_id": 208,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A proposed dual-resonance method for high-sensitivity gas sensing represents a notable technical advancement in scientific measurement techniques."
+      },
+      {
+        "event_id": 209,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "The evolution of food analysis through spectroscopy and machine learning reflects substantive methodological progress in scientific research."
+      },
+      {
+        "event_id": 210,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          }
+        ],
+        "reason": "A review exploring the human gut microbiome using multi-omics and AI offers valuable scientific insights into biological dark matter."
+      },
+      {
+        "event_id": 211,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "high"
+          },
+          {
+            "category": "Science",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Simultaneous technical difficulties impacting multiple long-standing NASA Mars exploration missions constitute a significant development in space exploration."
+      },
+      {
+        "event_id": 212,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "An educational piece exploring the scientific mystery of ice friction offers minor general knowledge enhancement."
+      },
+      {
+        "event_id": 213,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A promotional space photography release captured via consumer hardware possesses minimal substantive scientific or news value."
+      },
+      {
+        "event_id": 214,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The deployment of robotic in-space welding technology to the International Space Station is a meaningful technological test for extraterrestrial construction."
+      },
+      {
+        "event_id": 215,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "Science",
+            "relevance": "high"
+          },
+          {
+            "category": "Technology",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A published research paper utilizing autoencoders to improve global seismic clustering represents a solid methodological contribution to earth sciences."
+      },
+      {
+        "event_id": 216,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Science",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "The successful commercial launch of a cargo ship to orbit is a routine yet substantial event in ongoing aerospace logistics."
+      },
+      {
+        "event_id": 217,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Education",
+            "relevance": "high"
+          },
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "An informational overview comparing distance and online MBA options for working professionals provides practical academic guidance."
+      },
+      {
+        "event_id": 218,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          },
+          {
+            "category": "Education",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Details regarding India's national overseas scholarship scheme for scheduled tribe students carry substantive importance for educational equity and policy awareness."
+      },
+      {
+        "event_id": 219,
+        "importance": "high",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          },
+          {
+            "category": "Business",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Significant market growth in Indian REITs and InvITs alongside regulatory warnings from SEBI over valuations and governance represent a major economic development."
+      },
+      {
+        "event_id": 220,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "low"
+          }
+        ],
+        "reason": "Tourism and adventure activity updates for a specific heritage location constitute routine travel and lifestyle reporting."
+      },
+      {
+        "event_id": 221,
+        "importance": "minimal",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A list of mythological baby names is trivial lifestyle content with negligible broader news value."
+      }
+    ],
+    "12": [
+      {
+        "event_id": 222,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "President Droupadi Murmu attending the prominent Hornbill Festival in Nagaland is a notable national cultural event."
+      },
+      {
+        "event_id": 223,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The 5th edition of the Koshala Literature Festival in Lucknow highlights literary and cultural dialogue across the country."
+      },
+      {
+        "event_id": 224,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          }
+        ],
+        "reason": "A profile on an automotive storyteller blending travel and culture across regions represents minor cultural feature news."
+      },
+      {
+        "event_id": 225,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "moderate"
+          },
+          {
+            "category": "National",
+            "relevance": "low"
+          }
+        ],
+        "reason": "A cultural feature detailing the significance of silver jewelry within a specific Indian community offers heritage insight but limited broader impact."
+      },
+      {
+        "event_id": 226,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "high"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "high"
+          }
+        ],
+        "reason": "The Prime Minister's public tribute to cultural icon Dr. Bhupen Hazarika underscores national recognition of his unifying artistic legacy."
+      },
+      {
+        "event_id": 227,
+        "importance": "low",
+        "categories": [
+          {
+            "category": "International",
+            "relevance": "low"
+          },
+          {
+            "category": "Business",
+            "relevance": "low"
+          }
+        ],
+        "reason": "The felicitation of a corporate founder in the UAE highlights bilateral ties but carries minimal broad news value."
+      },
+      {
+        "event_id": 228,
+        "importance": "moderate",
+        "categories": [
+          {
+            "category": "National",
+            "relevance": "moderate"
+          },
+          {
+            "category": "Culture & Entertainment",
+            "relevance": "high"
+          }
+        ],
+        "reason": "Reflecting on Bhupen Hazarika's cinematic legacy and his role in bringing Northeast stories to Indian cinema provides meaningful cultural and historical awareness."
+      }
+    ]
+  }
+}

@@ -165,6 +165,7 @@ def has_action_conflict(article1, article2):
     )
 
 
+
 def get_connection():
     database_url = os.getenv("DATABASE_URL")
 
@@ -176,8 +177,11 @@ def get_connection():
     return psycopg.connect(
         database_url,
         row_factory=dict_row,
-        connect_timeout=10
+        connect_timeout=10,
+        prepare_threshold=None,
+        sslmode="require"
     )
+
 
 
 def create_table():
